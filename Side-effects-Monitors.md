@@ -4,7 +4,7 @@ Examples of side effects controlled are running side effects and fatigue side ef
 Multiple side effects can be registered, and their effects will be combined to determine the final player state.\
 Zara has a number of pre-defined side effects that you can use.
 
-## How to register a side effect controller
+## How to register a side effect monitor
 To register side effects controller for a particular Zara instance, call
 ``` rust
 let running_effects = RunningSideEffects::new();
