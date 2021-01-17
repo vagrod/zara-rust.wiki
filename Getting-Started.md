@@ -47,11 +47,11 @@ let person = zara::ZaraController::new(events_listener);
 Now you can define which [disease monitors](https://github.com/vagrod/zara-rust/wiki/Disease-Monitors) and [side effects monitors](https://github.com/vagrod/zara-rust/wiki/Side-effects-Monitors) to add to this particular instance of Zara.
 
 ## Progressing Zara state
-You need to call `update` method **every frame** for every Zara instance and pass `frame_time` parameter to it. `frame_time` is a measure of time, in seconds, that are elapsed since last `update` call.
+You need to call `update` method **every frame** for every Zara instance and pass `frame_time` parameter to it. `frame_time` is a measure of time, in real seconds, that are elapsed since last `update` call.
 ``` rust
 // Update Zara state
 person.update(frame_time);
 ```
 
 ## Progressing game time
-You must [progress game time](https://github.com/vagrod/zara-rust/wiki/Game-Time) every frame.
+You must [progress game time](https://github.com/vagrod/zara-rust/wiki/Game-Time) **every frame**.
