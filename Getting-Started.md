@@ -1,0 +1,43 @@
+First of all, you need to declare a `struct` that implements `zara::utils::event::Listener` trait, like so:
+``` rust 
+struct ZaraEventsListener;
+impl Listener for ZaraEventsListener {
+    fn notify(&mut self, event: &Event) {
+        match event {
+            Event::ItemConsumed {item} => {
+                println!("Item {} consumed", item.name);
+            },
+            Event::WokeUp => {
+                println!("Woke up!");
+            },
+            _ => println!("Other event")
+        }
+    }
+}
+
+```
+
+After that, create an instance of the `events listener`. It will be passed to the Zara initialization method later:
+``` rust
+// Instantiate our events listener
+let events_listener = ZaraEventsListener;
+```
+
+Zara can be initialized using the pre-defined [environment](https://github.com/vagrod/zara-rust/wiki/Environment), or with the default one.\
+To create a new instance of Zara (new "person") with pre-defined environment, use this code:
+``` rust
+// Initialize Zara instance
+let person =
+    zara::ZaraController::with_environment (
+    events_listener, environment
+);
+```
+where `environment` is an instance of `zara::utils::EnvironmentC`.
+
+To create an instance of Zara with default environment, use this:
+``` rust
+// Initialize Zara instance
+let person = zara::ZaraController::new(events_listener);
+```
+
+Now you can define which [disease monitors](https://github.com/vagrod/zara-rust/wiki/Disease-Monitors) and [side effects monitors](https://github.com/vagrod/zara-rust/wiki/Side-effects-Monitors) to add to Zara.
