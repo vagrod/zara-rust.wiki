@@ -1,0 +1,11 @@
+To mark [consumable](https://github.com/vagrod/zara-rust/wiki/Consumables) spoilable, you need to set its `spoiling` option. This option must be an instance of an object that implements the `zara::inventory::SpoilingBehavior` trait.
+
+``` rust
+struct MeatSpoilingDescription;
+impl SpoilingBehavior for MeatItem {
+    fn fresh_poisoning_chance(&self) -> usize { 2 }
+    fn spoil_poisoning_chance(&self) -> usize { 15 }
+    fn spoil_time(&self) -> GameTimeC { GameTimeC { day: 0, hour: 2, minute: 30, second: 0. } }
+}
+```
+This means that this item will spoil in `2 hours 30 minutes` after being picked up fresh, and have `2%` of getting food poisoning when consumed fresh, and `15%` when consumed spoiled.
