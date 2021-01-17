@@ -5,4 +5,5 @@ This wiki is for product that is in very early stage of development.
 [Getting started](https://github.com/vagrod/zara-rust/wiki/Getting-Started)\
 [About game time](https://github.com/vagrod/zara-rust/wiki/Game-Time)\
 [Disease monitors](https://github.com/vagrod/zara-rust/wiki/Disease-Monitors)\
-[Side effects monitors](https://github.com/vagrod/zara-rust/wiki/Side-effects-Monitors)
+[Side effects monitors](https://github.com/vagrod/zara-rust/wiki/Side-effects-Monitors)\
+[Sleeping](https://github.com/vagrod/zara-rust/wiki/Sleeping)
