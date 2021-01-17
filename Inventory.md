@@ -38,7 +38,7 @@ This trait has a number of functions:
 - `consumable`: optional component that can have a value of `zara::inventory::ConsumableBehavior` trait object that marks this item kind as a [consumable](https://github.com/vagrod/zara-rust/wiki/Consumables) and describes properties of this item as a food or water of some sort
 
 ``` rust
-struct TestItem {
+struct MeatItem {
     count: Cell<usize>
 }
 impl InventoryItem for MeatItem {
