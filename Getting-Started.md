@@ -1,3 +1,5 @@
+## Declaring events listener
+
 First of all, you need to declare a `struct` that implements `zara::utils::event::Listener` trait, like so:
 ``` rust 
 struct ZaraEventsListener;
@@ -23,6 +25,7 @@ After that, create an instance of the `events listener`. It will be passed to th
 let events_listener = ZaraEventsListener;
 ```
 
+## Initializing Zara instance
 Zara can be initialized using the pre-defined [environment](https://github.com/vagrod/zara-rust/wiki/Environment), or with the default one.\
 To create a new instance of Zara (new "person") with pre-defined environment, use this code:
 ``` rust
@@ -40,4 +43,12 @@ To create an instance of Zara with default environment, use this:
 let person = zara::ZaraController::new(events_listener);
 ```
 
+## Registering monitors
 Now you can define which [disease monitors](https://github.com/vagrod/zara-rust/wiki/Disease-Monitors) and [side effects monitors](https://github.com/vagrod/zara-rust/wiki/Side-effects-Monitors) to add to Zara.
+
+## Progressing Zara state
+You need to call `update` method **every frame** for every Zara instance and pass `frame_time` parameter to it. `frame_time` is a measure of time, in seconds, that are elapsed since last `update` call.
+``` rust
+// Update Zara state
+person.update(frame_time);
+```
