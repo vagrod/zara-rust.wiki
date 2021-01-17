@@ -7,7 +7,7 @@ impl ConsumableBehavior for MeatItem {
     fn is_water(&self) -> bool { false }
     fn water_gain_per_dose(&self) -> f32 { 6.1 }
     fn food_gain_per_dose(&self) -> f32 { 14.2 }
-    fn spoiling(&self) -> Option<&dyn SpoilingBehavior> { None }
+    fn spoiling(&self) -> Option<&dyn SpoilingBehavior> { Option::some(MeatSpoilingDescription) }
 }
 ```
 - `is_food` tells if this item is a food
