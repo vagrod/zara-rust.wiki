@@ -7,7 +7,7 @@ This wiki is for product that is in very early stage of development.
 [Controlling weather options](https://github.com/vagrod/zara-rust/wiki/Controlling-weather)\
 [Controlling player status](https://github.com/vagrod/zara-rust/wiki/Controlling-player-status)\
 [Inventory](https://github.com/vagrod/zara-rust/wiki/Inventory)\
-&nbsp;&nbsp;&nbsp;&nbsp;[Consumebles](https://github.com/vagrod/zara-rust/wiki/Consumables)\
+&nbsp;&nbsp;&nbsp;&nbsp;[Consumables](https://github.com/vagrod/zara-rust/wiki/Consumables)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Spoilable consumables](https://github.com/vagrod/zara-rust/wiki/Spoilable-consumables)\
 [Disease monitors](https://github.com/vagrod/zara-rust/wiki/Disease-Monitors)\
 [Side effects monitors](https://github.com/vagrod/zara-rust/wiki/Side-effects-Monitors)\
