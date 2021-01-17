@@ -4,6 +4,8 @@ This wiki is for product that is in very early stage of development.
 
 [Getting started](https://github.com/vagrod/zara-rust/wiki/Getting-Started)\
 [About game time](https://github.com/vagrod/zara-rust/wiki/Game-Time)\
+[Controlling weather options](https://github.com/vagrod/zara-rust/wiki/Controlling-weather)\
+[Controlling player status](https://github.com/vagrod/zara-rust/wiki/Controlling-player-status)\
 [Inventory](https://github.com/vagrod/zara-rust/wiki/Inventory)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Consumebles](https://github.com/vagrod/zara-rust/wiki/Consumables)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Spoilable consumables](https://github.com/vagrod/zara-rust/wiki/Spoilable-consumables)\
