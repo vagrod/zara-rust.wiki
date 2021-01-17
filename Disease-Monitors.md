@@ -1,6 +1,6 @@
-## How to declare disease monitor
-
 Disease monitors are nodes that can look at Zara state and decide to spawn (or not to spawn) a [disease](https://github.com/vagrod/zara-rust/wiki/Diseases).
+
+## How to declare disease monitor
 
 To define a new disease monitor, you need to create a `struct` that implements `zara::health::disease::DiseaseMonitor` trait:
 ``` rust
