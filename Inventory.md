@@ -12,6 +12,15 @@ let weight = person.inventory.get_weight();
 ```
 This value is cached, so you can use it frequently.
 
+## Accessing inventory items
+To access collection of inventory items directly, use the `items` field. In order to do anything with it, you must borrow the collection:
+``` rust
+let b = person.inventory.items.borrow();
+let item = b.get("Meat").unwrap();
+```
+In this example `item` will contain boxed instance of the item.\
+**Do not alter this collection directly, use add_item, remove_item methods, otherwise inventory weight will not be recalculated.**
+
 ## Implementing inventory items
 To declare a new type of inventory item, you need to create a `struct` that implements the `zara::inventory::InventoryItem` trait.
 
