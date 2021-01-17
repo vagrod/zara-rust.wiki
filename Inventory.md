@@ -21,6 +21,12 @@ let item = b.get("Meat").unwrap();
 In this example `item` will contain boxed instance of the item.\
 **Do not alter this collection directly, use add_item, remove_item methods, otherwise inventory weight will not be recalculated.**
 
+## Checking if item exists
+You can check if item exists in the inventory by calling the `has_item` function that returns `bool`.
+``` rust
+let result = person.inventory.has_item(item_name);
+```
+
 ## Implementing inventory items
 To declare a new type of inventory item, you need to create a `struct` that implements the `zara::inventory::InventoryItem` trait.
 
