@@ -19,7 +19,7 @@ impl DiseaseMonitor for FluMonitor {
 It has two methods, `check` and `on_consumed`.
 - `check` method is called once every real second (more frequently while [sleeping](https://github.com/vagrod/zara-rust/wiki/Sleeping)) and provides all necessary information ("snapshot") about Zara instance state at that moment. It is accessible via the `frame_data` argument. You can look at the current [game time](https://github.com/vagrod/zara-rust/wiki/Game-Time), current weather conditions, player health status, his diseases, fatigue, and much more. With this information in hand, you can decide to spawn a new disease.
 
-- `on_consumed` method is called every time player eats or drinks something. It is useful, for example, it you want to spawn food poisoning. This method also has `health` argument; method it has no access to the whole Zara state, and knows only the current [game time](https://github.com/vagrod/zara-rust/wiki/Game-Time) and item that has been consumed.
+- `on_consumed` method is called every time player eats or drinks something. It is useful, for example, it you want to spawn food poisoning. This method also has `health` argument; method it has no access to the whole Zara state, and knows only the current [game time](https://github.com/vagrod/zara-rust/wiki/Game-Time) and [item that has been consumed](https://github.com/vagrod/zara-rust/wiki/Consumables).
 
 ## How to spawn a disease 
 To do that, you have access to the `Health` object that has method `spawn_disease`:
