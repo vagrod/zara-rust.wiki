@@ -6,7 +6,7 @@ This wiki is for product that is in very early stage of development.
 [About game time](https://github.com/vagrod/zara-rust/wiki/Game-Time)\
 [Controlling weather options](https://github.com/vagrod/zara-rust/wiki/Controlling-weather)\
 [Controlling player status](https://github.com/vagrod/zara-rust/wiki/Controlling-player-status)\
-[How to control stamina regain rate](https://github.com/vagrod/zara-rust/wiki/Changing-stamina-regain-rate)\
+[How to control regain rates](https://github.com/vagrod/zara-rust/wiki/Changing-stamina-regain-rate)\
 [Inventory](https://github.com/vagrod/zara-rust/wiki/Inventory)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Consumables](https://github.com/vagrod/zara-rust/wiki/Consumables)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Spoilable consumables](https://github.com/vagrod/zara-rust/wiki/Spoilable-consumables)\
