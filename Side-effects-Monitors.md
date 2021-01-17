@@ -21,9 +21,9 @@ impl SideEffectsMonitor for MySideEffects {
             ... some logic
 
             return SideEffectDeltasC {
-                body_temp_bonus: crate::utils::lerp(0., MAX_HEART_RATE_IMPACT, p),
-                top_pressure_bonus: crate::utils::lerp(0., MAX_TOP_PRESSURE_IMPACT, p),
-                bottom_pressure_bonus: crate::utils::lerp(0., MAX_BOTTOM_PRESSURE_IMPACT, p),
+                body_temp_bonus: zara::utils::lerp(0., MAX_HEART_RATE_IMPACT, p),
+                top_pressure_bonus: zara::utils::lerp(0., MAX_TOP_PRESSURE_IMPACT, p),
+                bottom_pressure_bonus: zara::utils::lerp(0., MAX_BOTTOM_PRESSURE_IMPACT, p),
 
                 ..Default::default()
             }
