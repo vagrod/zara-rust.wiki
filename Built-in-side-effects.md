@@ -4,4 +4,4 @@ Makes player's vitals fluctuate by small margin, making them more life-like.
 - `RunningSideEffects`\
 Enables stamina, fatigue and water drain; heart rate, blood pressure and body temperature increase when running.
 - `FatigueSideEffects`\
-Will increase player's fatigue value according to the time he last slept.
+Will increase player's fatigue value according to the time he last slept and for how long.
