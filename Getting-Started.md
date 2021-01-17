@@ -44,7 +44,7 @@ let person = zara::ZaraController::new(events_listener);
 ```
 
 ## Registering monitors
-Now you can define which [disease monitors](https://github.com/vagrod/zara-rust/wiki/Disease-Monitors) and [side effects monitors](https://github.com/vagrod/zara-rust/wiki/Side-effects-Monitors) to add to Zara.
+Now you can define which [disease monitors](https://github.com/vagrod/zara-rust/wiki/Disease-Monitors) and [side effects monitors](https://github.com/vagrod/zara-rust/wiki/Side-effects-Monitors) to add to this particular instance of Zara.
 
 ## Progressing Zara state
 You need to call `update` method **every frame** for every Zara instance and pass `frame_time` parameter to it. `frame_time` is a measure of time, in seconds, that are elapsed since last `update` call.
