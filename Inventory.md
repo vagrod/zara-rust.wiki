@@ -10,6 +10,7 @@ To access total inventory weight (in grams), call
 ``` rust
 let weight = person.inventory.get_weight();
 ```
+This value is cached, so you can use it frequently.
 
 ## Implementing inventory items
 To declare a new type of inventory item, you need to create a `struct` that implements the `zara::inventory::InventoryItem` trait.
