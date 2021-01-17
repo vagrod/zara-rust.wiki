@@ -1,4 +1,4 @@
-Side effects are used to dynamically affect player's health parameters (like vitals of fatigue).\
+Side effects are used to dynamically affect player's health parameters (like vitals or fatigue).\
 Examples of side effects controlled are running side effects and fatigue side effects. Running side effects controller monitors player state and if he is starting to run, it will increase player's heart rate, blood pressure, fatigue and will decrease his stamina. Fatigue side effects controller will look at the time when player last slept, and affect his fatigue.
 
 Multiple side effects can be registered, and their effects will be combined to determine the final player state.\
