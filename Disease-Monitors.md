@@ -1,0 +1,39 @@
+## How to declare disease monitor
+
+Disease monitors are nodes that can look at Zara state and decide to spawn (or not to spawn) a [disease](https://github.com/vagrod/zara-rust/wiki/Diseases).
+
+To define a new disease monitor, you need to create a `struct` that implements `zara::health::disease::DiseaseMonitor` trait:
+``` rust
+struct FluMonitor;
+impl DiseaseMonitor for FluMonitor {
+    fn check(&self, health: &Health, frame_data: &FrameSummaryC) {
+        println!("Flu monitor check: {}", frame_data.game_time_delta);
+    }
+
+    fn on_consumed(&self, health: &Health, game_time: &GameTimeC, item: &ConsumableC) {
+        println!("Flu monitor on consumed: {}", item.name);
+    }
+}
+```
+
+It has two methods, `check` and `on_consumed`. \
+`check` method is called once every real second and provides all necessary information ("snapshot") about Zara instance state at that moment. It is accessible via the `frame_data` argument. You can look at the current game time, current weather conditions, player health status, his diseases, fatigue, and much more. With this information in hand, you can decide to spawn a new disease.
+
+`on_consumed` method is called every time player eats or drinks something. It is useful, for example, it you want to spawn food poisoning. This method also has `health` argument; method it has no access to the whole Zara state, and knows only the current game time and item that has been consumed.
+
+## How to spawn a disease 
+To do that, you have an access to the `Health` object that has method `spawn_disease`:
+``` rust
+health.spawn_disease(
+    Box::new(FluDisease::new()),
+    game_time.add_minutes(60)
+);
+```
+This will spawn a new `FluDisease` that will activate in `60` game minutes.
+
+## Registering disease monitors
+In order for a disease monitor to work, you need to register it. You can decide which monitors you want to register for each Zara instance. Just call `register_disease_monitor` method and pass an instance of your monitor:
+``` rust
+let flu_monitor = FluMonitor;
+person.health.register_disease_monitor(Box::new(flu_monitor));
+```
