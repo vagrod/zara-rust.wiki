@@ -8,7 +8,7 @@ person.inventory.add_item(...);
 
 To access total inventory weight (in grams), call
 ``` rust
-let weight = person.inventory.weight.get();
+let weight = person.inventory.get_weight();
 ```
 
 ## Implementing inventory items
