@@ -36,4 +36,4 @@ impl SideEffectsMonitor for MySideEffects {
 It has only `check` method that is called once every real second (more frequently while [sleeping](https://github.com/vagrod/zara-rust/wiki/Sleeping)). This method has `frame_data` argument that gives you access to the whole Zara state at this point in time. You can get current [game time](https://github.com/vagrod/zara-rust/wiki/Game-Time), player health status, current weather conditions and much more. Based on this data, you can decide, which bonuses to give.\
 You need to return `zara::health::side::SideEffectDeltasC` object that contains delta values for the player parameters you want to alter. 
 
-**IMPORTANT!** All deltas **except stamina** are absolute, i.e. they will be added to the healthy player state, not the current one. **Stamina delta** is relative and will be added every update to the **current stamina value**.
+**IMPORTANT!** All deltas **except stamina, food and water levels** are absolute, i.e. they will be added to the healthy player state, not the current one. **Stamina, food and water deltas** are relative and will be added every update to the **their current value**.
