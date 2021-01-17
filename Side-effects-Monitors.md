@@ -2,7 +2,7 @@ Side effects are used to dynamically affect player's health parameters (like vit
 Examples of side effects are running side effects and fatigue side effects. Running side effects controller monitors player state and if player starts to run, monitor will increase player's heart rate, blood pressure, fatigue and will decrease his stamina. Fatigue side effects controller will look at the time when player last slept, and affect his fatigue according to it.
 
 Multiple side effects can be registered, and their effects will be combined to determine the final player state.\
-Zara has a number of pre-defined side effects that you can use located in the `zara::health::side::builtin` module.
+Zara has a number of [pre-defined side effects](https://github.com/vagrod/zara-rust/wiki/Built-in-side-effects) that you can use located in the `zara::health::side::builtin` module.
 
 ## How to register a side effect monitor
 To register side effects monitor for a particular Zara instance, call
