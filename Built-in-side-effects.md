@@ -1,0 +1,5 @@
+Zara comes with a number of ready-to use [side effects monitors](https://github.com/vagrod/zara-rust/wiki/Side-effects-Monitors) that you can apply to your Zara instance. These are located in a `zara::health::side::builtin` module:
+- DynamicVitalsSideEffect\
+Makes player's vitals fluctuate by small margin, making them more life-like.
+- RunningSideEffects\
+Enables stamina drain, heart rate, blood pressure and body temperature increase when running.
