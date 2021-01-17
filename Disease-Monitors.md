@@ -22,7 +22,7 @@ It has two methods, `check` and `on_consumed`. \
 `on_consumed` method is called every time player eats or drinks something. It is useful, for example, it you want to spawn food poisoning. This method also has `health` argument; method it has no access to the whole Zara state, and knows only the current [game time](https://github.com/vagrod/zara-rust/wiki/Game-Time) and item that has been consumed.
 
 ## How to spawn a disease 
-To do that, you have an access to the `Health` object that has method `spawn_disease`:
+To do that, you have access to the `Health` object that has method `spawn_disease`:
 ``` rust
 health.spawn_disease(
     Box::new(FluDisease::new()),
