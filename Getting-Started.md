@@ -16,7 +16,7 @@ impl Listener for ZaraEventsListener {
 }
 
 ```
-
+This structure will receive all Zara events from the instance you pass it to.\
 After that, create an instance of the `events listener`. It will be passed to the Zara initialization method later:
 ``` rust
 // Instantiate our events listener
