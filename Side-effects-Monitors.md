@@ -1,0 +1,38 @@
+Side effects are used to dynamically affect player's health parameters (like vitals of fatigue).\
+Examples of side effects controlled are running side effects and fatigue side effects. Running side effects controller monitors player state and if he is starting to run, it will increase player's heart rate, blood pressure, fatigue and will decrease his stamina. Fatigue side effects controller will look at the time when player last slept, and affect his fatigue.
+
+Multiple side effects can be registered, and their effects will be combined to determine the final player state.\
+Zara has a number of pre-defined side effects that you can use.
+
+## How to register a side effect controller
+To register side effects controller for a particular Zara instance, call
+``` rust
+let running_effects = RunningSideEffects::new();
+person.health.register_side_effect_monitor(Box::new(running_effects));
+```
+Only effects that you register like that will be affecting player.
+
+## How to implement new side effects
+To create your own side effects monitor, you need to implement the `zara::health::side::SideEffectsMonitor` trait:
+``` rust
+impl SideEffectsMonitor for MySideEffects {
+    fn check(&self, frame_data: &FrameSummaryC) -> SideEffectDeltasC {
+      if frame_data.player.is_swimming { // because why not? :)
+            ... some logic
+
+            return SideEffectDeltasC {
+                body_temp_bonus: crate::utils::lerp(0., MAX_HEART_RATE_IMPACT, p),
+                top_pressure_bonus: crate::utils::lerp(0., MAX_TOP_PRESSURE_IMPACT, p),
+                bottom_pressure_bonus: crate::utils::lerp(0., MAX_BOTTOM_PRESSURE_IMPACT, p),
+
+                ..Default::default()
+            }
+        }
+
+        Default::default() // No effects otherwise
+    }
+}
+```
+It has only `check` method that is called every real second. This method has `frame_data` argument that gives you access to the whole Zara state at this point in time. You can get current game time, player health status, current weather conditions and much more. Based on this data, you can decide, which bonuses to give.\
+You need to return `zara::health::side::SideEffectDeltasC` object that contains delta values for the player parameters you want to alter. 
+**These deltas will be added to the healthy player state, not the current one. So these deltas are absolute, not relative!**
