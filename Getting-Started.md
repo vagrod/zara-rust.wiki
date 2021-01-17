@@ -52,3 +52,6 @@ You need to call `update` method **every frame** for every Zara instance and pas
 // Update Zara state
 person.update(frame_time);
 ```
+
+## Progressing game time
+You must [progress game time](https://github.com/vagrod/zara-rust/wiki/Game-Time) every frame.
