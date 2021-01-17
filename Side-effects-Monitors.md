@@ -5,7 +5,7 @@ Multiple side effects can be registered, and their effects will be combined to d
 Zara has a number of pre-defined side effects that you can use.
 
 ## How to register a side effect monitor
-To register side effects controller for a particular Zara instance, call
+To register side effects monitor for a particular Zara instance, call
 ``` rust
 let running_effects = RunningSideEffects::new();
 person.health.register_side_effect_monitor(Box::new(running_effects));
