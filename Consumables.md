@@ -15,3 +15,5 @@ impl ConsumableBehavior for MeatItem {
 - `water_gain_per_dose` tells how many water level percents (`0..100` range) single consuming of this item regain
 - `food_gain_per_dose` tells how many food level percents (`0..100` range) single consuming of this item regain
 - `spoiling` option that if set describes this consumable as [spoilable](https://github.com/vagrod/zara-rust/wiki/Spoilable-consumables).
+
+More on [how to eat or drink?](https://github.com/vagrod/zara-rust/wiki/How-to-eat-or-drink)
