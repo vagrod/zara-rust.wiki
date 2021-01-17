@@ -1,0 +1,6 @@
+To control how fast stamina regains, adjust this value:
+``` rust
+player.health.stamina_regain_rate.set(value);
+```
+
+Value is in `0..100` percents per game second. Default value is `0.1`.
