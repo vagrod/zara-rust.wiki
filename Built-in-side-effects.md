@@ -6,6 +6,6 @@ Enables stamina, fatigue and water drain; heart rate, blood pressure and body te
 - `FatigueSideEffects`\
 Will increase player's fatigue value according to the time he last slept and for how long.
 - `FoodDrainOverTimeSideEffect`\
-Will drain player's food level over time. Use `new` method to create.
+Will permanently drain player's food level over time. Use `new` method to create.
 - `WaterDrainOverTimeSideEffect`\
-Will drain player's water level over time. Use `new` method to create.
+Will permanently drain player's water level over time. Use `new` method to create.
