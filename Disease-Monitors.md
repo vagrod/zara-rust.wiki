@@ -35,5 +35,7 @@ This will spawn a new `FluDisease` that will activate in `60` game minutes.
 In order for a disease monitor to work, you need to register it. You can decide which monitors you want to register for each Zara instance. Just call `register_disease_monitor` method and pass an instance of your monitor:
 ``` rust
 let flu_monitor = FluMonitor;
-person.health.register_disease_monitor(Box::new(flu_monitor));
+let id = person.health.register_disease_monitor(Box::new(flu_monitor));
 ```
+
+This gives you `id` of this registration that you can use later to unregister this instance.
