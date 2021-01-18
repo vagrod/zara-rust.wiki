@@ -5,3 +5,7 @@ Makes player's vitals fluctuate by small margin, making them more life-like.
 Enables stamina, fatigue and water drain; heart rate, blood pressure and body temperature increase when running.
 - `FatigueSideEffects`\
 Will increase player's fatigue value according to the time he last slept and for how long.
+- `FoodDrainOverTimeSideEffect`\
+Will drain player's food level over time. Use `new` method to create.
+- `WaterDrainOverTimeSideEffect`\
+Will drain player's water level over time. Use `new` method to create.
