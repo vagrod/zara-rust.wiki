@@ -39,3 +39,6 @@ let id = person.health.register_disease_monitor(Box::new(flu_monitor));
 ```
 
 This gives you `id` of this registration that you can use later to unregister this instance.
+``` rust
+person.health.unregister_disease_monitor(id);
+```
