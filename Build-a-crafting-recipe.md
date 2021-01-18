@@ -26,4 +26,4 @@ let combination = crafting::Builder::start()
 Both of these approaches will result in a same `CraftingCombination` instance.\
 Order of the items does not matter.
 
-Every crafting combination has its unique `key` that is calculated dynamically for every set of items. Every particular set of items will always have the same `key` regardless of their order.
+Every crafting combination has its unique `unique_key` that is calculated dynamically for every set of items. Every particular set of items will always have the same `unique_key` regardless of their order.
