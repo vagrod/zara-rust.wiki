@@ -14,4 +14,5 @@ This wiki is for product that is in very early stage of development.
 [Disease monitors](https://github.com/vagrod/zara-rust/wiki/Disease-Monitors)\
 [Side effects monitors](https://github.com/vagrod/zara-rust/wiki/Side-effects-Monitors)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Built-in side effects](https://github.com/vagrod/zara-rust/wiki/Built-in-side-effects)\
+&nbsp;&nbsp;&nbsp;&nbsp;[How to build crafting combination (recipe)](https://github.com/vagrod/zara-rust/wiki/Build-a-crafting-recipe)\
 [Sleeping](https://github.com/vagrod/zara-rust/wiki/Sleeping)
