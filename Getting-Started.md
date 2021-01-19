@@ -58,3 +58,9 @@ You must [progress game time](https://github.com/vagrod/zara-rust/wiki/Game-Time
 
 ## Setting up crafting
 Now you can register your crafting recipes as described [here](https://github.com/vagrod/zara-rust/wiki/Register-crafting-combinations).
+
+## Actualize player state
+Zara needs to know, what player is doing at every game moment, so you need to make sure to [pass to Zara always actual player state data](https://github.com/vagrod/zara-rust/wiki/Controlling-player-status).
+
+## Actualize the environment
+It you have dynamic environment, be sure to [tell Zara when weather changes](https://github.com/vagrod/zara-rust/wiki/Controlling-weather).
