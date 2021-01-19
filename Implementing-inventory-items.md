@@ -8,9 +8,7 @@ This trait has a number of functions:
 - `consumable`: optional component that can have a value of `zara::inventory::ConsumableBehavior` trait object that marks this item kind as a [consumable](https://github.com/vagrod/zara-rust/wiki/Consumables) and describes properties of this item as a food or water of some sort
 
 ``` rust
-struct MeatItem {
-    count: Cell<usize>
-}
+struct MeatItem { count: Cell<usize> }
 impl InventoryItem for MeatItem {
     fn get_count(&self) -> usize { self.count.get() }
     fn set_count(&self, new_count: usize) { self.count.set(new_count); }
@@ -28,7 +26,7 @@ impl InventoryItem for MeatItem {
 Zara has a number of macros to help you write less code for your inventory:
 - `inv_item!` - implements simple inventory item trait, without consumable part. It receives item type, item (kind) name and item weight:
 ``` rust
-struct Knife { pub count: Cell<usize> }
+struct Knife { count: Cell<usize> }
 zara::inv_item!(Knife, "Knife", 432.);
 ```
 - `inv_food!` and `inv_water!` - implements `ConsumableBehavior` trait for food and water item respectively:
