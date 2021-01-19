@@ -5,7 +5,7 @@ All you need is to implement `zara::inventory::monitors::InventoryMonitor` trait
 ``` rust
 struct SpoiledFoodMonitor;
 impl InventoryMonitor for SpoiledFoodMonitor {
-    fn check(&self, inventory: &Inventory, frame_data: &FrameSummaryC) {
+    fn check(&self, inventory: &zara::inventory::Inventory, frame_data: &FrameSummaryC) {
         //... some logic
     }
 }
