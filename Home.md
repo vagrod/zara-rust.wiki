@@ -8,6 +8,7 @@ This wiki is for product that is in very early stage of development.
 [Controlling player status](https://github.com/vagrod/zara-rust/wiki/Controlling-player-status)\
 [How to control regain rates](https://github.com/vagrod/zara-rust/wiki/Changing-regain-rates)\
 [Inventory](https://github.com/vagrod/zara-rust/wiki/Inventory)\
+&nbsp;&nbsp;&nbsp;&nbsp;[Implementing inventory items](https://github.com/vagrod/zara-rust/wiki/Implementing-inventory-items)\
 &nbsp;&nbsp;&nbsp;&nbsp;Crafting\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[How to build crafting combination (recipe)](https://github.com/vagrod/zara-rust/wiki/Build-a-crafting-recipe)\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Registering crafting combinations in Zara](https://github.com/vagrod/zara-rust/wiki/Register-crafting-combinations)\
