@@ -4,19 +4,6 @@ Examples of side effects are running side effects and fatigue side effects. Runn
 Multiple side effects can be registered, and their effects will be combined to determine the final player state.\
 Zara has a number of [pre-defined side effects](https://github.com/vagrod/zara-rust/wiki/Built-in-side-effects) that you can use located in the `zara::health::side::builtin` module.
 
-## How to register a side effect monitor
-To register side effects monitor for a particular Zara instance, call
-``` rust
-let running_effects = RunningSideEffects::new();
-let id = person.health.register_side_effect_monitor(Box::new(running_effects));
-```
-Only effects that you register like that will be affecting player.
-
-This gives you `id` of this registration that you can use later to unregister this instance.
-``` rust
-person.health.unregister_side_effect_monitor(id);
-```
-
 ## How to implement new side effects
 To create your own side effects monitor, you need to implement the `zara::health::side::SideEffectsMonitor` trait:
 ``` rust
@@ -52,3 +39,16 @@ Every time Zara decides to re-calculate player's health state and vitals, is sta
 - water level
 ```
 These ones are **relative**, i.e. on every health state update their values start not with their default values but with their current ones. And when calculating deltas for them, you must account for that.
+
+## How to register a side effect monitor
+To register side effects monitor for a particular Zara instance, call
+``` rust
+let running_effects = RunningSideEffects::new();
+let id = person.health.register_side_effect_monitor(Box::new(running_effects));
+```
+Only effects that you register like that will be affecting player.
+
+This gives you `id` of this registration that you can use later to unregister this instance.
+``` rust
+person.health.unregister_side_effect_monitor(id);
+```
