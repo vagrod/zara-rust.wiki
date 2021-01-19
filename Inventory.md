@@ -28,31 +28,7 @@ let result = person.inventory.has_item(item_name);
 ```
 
 ## Implementing inventory items
-To declare a new type of inventory item, you need to create a `struct` that implements the `zara::inventory::InventoryItem` trait.
-
-This trait has a number of functions:
-- `get_name`: returns the unique name of this item **kind**, not the unique name of the item instance.
-- `get_count`: returns how many items of this kind is present
-- `set_count`: sets how many items of this kind is present
-- `get_total_weight`: returns the weight of all items of this kind, in grams
-- `consumable`: optional component that can have a value of `zara::inventory::ConsumableBehavior` trait object that marks this item kind as a [consumable](https://github.com/vagrod/zara-rust/wiki/Consumables) and describes properties of this item as a food or water of some sort
-
-``` rust
-struct MeatItem {
-    count: Cell<usize>
-}
-impl InventoryItem for MeatItem {
-    fn get_count(&self) -> usize { self.count.get() }
-    fn set_count(&self, new_count: usize) { self.count.set(new_count); }
-    fn get_name(&self) -> String { String::from("Meat") }
-    fn get_total_weight(&self) -> f32 {
-        const WEIGHT_PER_UNIT: f32 = 0.4;
-
-        self.count.get() as f32 * WEIGHT_PER_UNIT
-    }
-    fn consumable(&self) -> Option<&dyn ConsumableBehavior> { Some(&MeatConsumableDescription) }
-}
-```
+You can implement new item types by implementing trait `zara::inventory::items::InventoryItem` by hand, or use macros. More on this [here](https://github.com/vagrod/zara-rust/wiki/Implementing-inventory-items).\
 **Do not change `count` of the item directly. If you do so, inventory won't refresh its total weight.**
 
 ## How to add items to the inventory
