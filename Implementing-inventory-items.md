@@ -29,7 +29,7 @@ Zara has a number of macros to help you write less code for your inventory:
 struct Knife { count: Cell<usize> }
 zara::inv_item!(Knife, "Knife", 432.);
 ```
-This macros handles `count` change as well, so for the basic inventory item implementation it is all you need.
+This macros handles `count` change and weigh calculation as well, so for the basic inventory item implementation it is all you need.
 - `inv_food!` and `inv_water!` - implements `ConsumableBehavior` trait for food and water item respectively:
 ``` rust
 pub struct MeatConsumableOption;
