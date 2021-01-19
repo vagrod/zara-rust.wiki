@@ -8,12 +8,12 @@ This wiki is for product that is in very early stage of development.
 [Controlling player status](https://github.com/vagrod/zara-rust/wiki/Controlling-player-status)\
 [How to control regain rates](https://github.com/vagrod/zara-rust/wiki/Changing-regain-rates)\
 [Inventory](https://github.com/vagrod/zara-rust/wiki/Inventory)\
+&nbsp;&nbsp;&nbsp;&nbsp;[How to build crafting combination (recipe)](https://github.com/vagrod/zara-rust/wiki/Build-a-crafting-recipe)\
+&nbsp;&nbsp;&nbsp;&nbsp;[Registering crafting combinations in Zara](https://github.com/vagrod/zara-rust/wiki/Register-crafting-combinations)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Consumables](https://github.com/vagrod/zara-rust/wiki/Consumables)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Spoilable consumables](https://github.com/vagrod/zara-rust/wiki/Spoilable-consumables)\
 &nbsp;&nbsp;&nbsp;&nbsp;[How to eat or drink?](https://github.com/vagrod/zara-rust/wiki/How-to-eat-or-drink)\
 [Disease monitors](https://github.com/vagrod/zara-rust/wiki/Disease-Monitors)\
 [Side effects monitors](https://github.com/vagrod/zara-rust/wiki/Side-effects-Monitors)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Built-in side effects](https://github.com/vagrod/zara-rust/wiki/Built-in-side-effects)\
-&nbsp;&nbsp;&nbsp;&nbsp;[How to build crafting combination (recipe)](https://github.com/vagrod/zara-rust/wiki/Build-a-crafting-recipe)\
-&nbsp;&nbsp;&nbsp;&nbsp;[Registering crafting combinations in Zara](https://github.com/vagrod/zara-rust/wiki/Register-crafting-combinations)\
 [Sleeping](https://github.com/vagrod/zara-rust/wiki/Sleeping)
