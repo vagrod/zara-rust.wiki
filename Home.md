@@ -16,6 +16,7 @@ This wiki is for product that is in very early stage of development.
 &nbsp;&nbsp;&nbsp;&nbsp;[Consumables](https://github.com/vagrod/zara-rust/wiki/Consumables)\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Spoilable consumables](https://github.com/vagrod/zara-rust/wiki/Spoilable-consumables)\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[How to eat or drink?](https://github.com/vagrod/zara-rust/wiki/How-to-eat-or-drink)\
+&nbsp;&nbsp;&nbsp;&nbsp;[Inventory monitors](https://github.com/vagrod/zara-rust/wiki/Inventory-Monitors)\
 [Disease monitors](https://github.com/vagrod/zara-rust/wiki/Disease-Monitors)\
 [Side effects monitors](https://github.com/vagrod/zara-rust/wiki/Side-effects-Monitors)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Built-in side effects](https://github.com/vagrod/zara-rust/wiki/Built-in-side-effects)\
