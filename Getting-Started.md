@@ -55,3 +55,6 @@ person.update(frame_time);
 
 ## Progressing game time
 You must [progress game time](https://github.com/vagrod/zara-rust/wiki/Game-Time) **every frame**.
+
+## Setting up crafting
+Now you can register your crafting recipes as described [here](https://github.com/vagrod/zara-rust/wiki/Register-crafting-combinations).
