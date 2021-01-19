@@ -42,3 +42,13 @@ It has only `check` method that is called once every real second (more frequentl
 You need to return `zara::health::side::SideEffectDeltasC` object that contains delta values for the player parameters you want to alter. 
 
 **IMPORTANT!** All deltas **except stamina, blood, food and water levels** are absolute, i.e. they will be added to the healthy player state, not the current one. **Stamina, blood, food and water deltas** are relative and will be added every update to the **their current values**.
+
+## What are absolute and relative deltas
+Every time Zara decides to re-calculate player's health state and vitals, is starts with a "clean sheet" (healthy state) and adds to it bonuses that side monitor returns. Values that are started as default ones every time are called absolute, so all bonuses for those values must be calculated with that in mind. All health/vitals properties **except** these ones are **absolute**:
+```
+- stamina
+- blood level
+- food level
+- water level
+```
+These ones are **relative**, i.e. on every health state update their values start not with their default values but with their current ones. And when calculating deltas for them, you must account for that.
