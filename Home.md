@@ -18,8 +18,8 @@ This wiki is for product that is in very early stage of development.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[How to eat or drink?](https://github.com/vagrod/zara-rust/wiki/How-to-eat-or-drink)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Inventory monitors](https://github.com/vagrod/zara-rust/wiki/Inventory-Monitors)\
 Diseases\
-&nbsp;&nbsp;&nbsp;&nbsp;[Declaring a disease](https://github.com/vagrod/zara-rust/wiki/Declaring-Disease)\
-&nbsp;&nbsp;&nbsp;&nbsp;[Spawning a disease](https://github.com/vagrod/zara-rust/wiki/Spawning-Disease)\
+&nbsp;&nbsp;&nbsp;&nbsp;[Declaring a disease](https://github.com/vagrod/zara-rust/wiki/Declaring-a-Disease)\
+&nbsp;&nbsp;&nbsp;&nbsp;[Spawning a disease](https://github.com/vagrod/zara-rust/wiki/Spawning-a-Disease)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Disease monitors](https://github.com/vagrod/zara-rust/wiki/Disease-Monitors)\
 [Side effects monitors](https://github.com/vagrod/zara-rust/wiki/Side-effects-Monitors)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Built-in side effects](https://github.com/vagrod/zara-rust/wiki/Built-in-side-effects)\
