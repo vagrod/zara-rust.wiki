@@ -30,6 +30,11 @@ struct Knife { count: Cell<usize> }
 zara::inv_item!(Knife, "Knife", 432.);
 ```
 This macros handles `count` change and weight calculation as well, so for the basic inventory item implementation it is all you need.
+- `inv_item_cons!` - implements inventory item, like above, but with a consumable option:
+``` rust
+struct Meat { count: Cell<usize> }
+zara::inv_item_cons!(Meat, "Meat", 351., Some(&MeatConsumableOption));
+```
 - `inv_food!` and `inv_water!` - implements `ConsumableBehavior` trait for food and water item respectively:
 ``` rust
 pub struct MeatConsumableOption;
