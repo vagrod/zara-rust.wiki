@@ -42,7 +42,7 @@ impl Disease for Flu {
                     .with_target_body_temp(37.3)
                     .with_target_heart_rate(85.)
                     .with_target_blood_pressure(130., 90.)
-                    .will_reach_target_in(1)
+                    .will_reach_target_in(1.)
                     .will_end()
             .build(),
 
