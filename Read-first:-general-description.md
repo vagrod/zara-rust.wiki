@@ -26,3 +26,7 @@ add to it all disease monitors (if any)
 add to it all side effects monitors (if any)
 add to it all inventory monitors (if any)
 ```
+and then
+```
+call update method on this instance every frame
+```
