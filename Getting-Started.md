@@ -46,6 +46,12 @@ let person = zara::ZaraController::new(events_listener);
 ## Registering monitors (optional)
 Now you can define which [disease monitors](https://github.com/vagrod/zara-rust/wiki/Disease-Monitors), [inventory monitors](https://github.com/vagrod/zara-rust/wiki/Inventory-Monitors) and [side effects monitors](https://github.com/vagrod/zara-rust/wiki/Side-effects-Monitors) to add to this particular instance of Zara.
 
+## Setting up crafting (optional)
+Now you can register your crafting recipes as described [here](https://github.com/vagrod/zara-rust/wiki/Register-crafting-combinations).
+
+## Registering clothes groups (optional)
+Also at this stage you can register any clothes groups, if you have any -- as described [here](https://github.com/vagrod/zara-rust/wiki/Register-clothes-groups).
+
 ## Progressing Zara state
 You need to call `update` method **every frame** for every Zara instance and pass `frame_time` parameter to it. `frame_time` is a measure of time, in real seconds, that are elapsed since last `update` call.
 ``` rust
@@ -56,14 +62,8 @@ person.update(frame_time);
 ## Progressing game time
 You must [progress game time](https://github.com/vagrod/zara-rust/wiki/Game-Time) **every frame**.
 
-## Setting up crafting (optional)
-Now you can register your crafting recipes as described [here](https://github.com/vagrod/zara-rust/wiki/Register-crafting-combinations).
-
-## Registering clothes groups (optional)
-Also at this stage you can register any clothes groups, if you have any -- as described [here](https://github.com/vagrod/zara-rust/wiki/Register-clothes-groups).
-
-## Actualize player state
+## Actualize player state (optional)
 Zara needs to know, what player is doing at every game moment, so you need to make sure to [pass to Zara always actual player state data](https://github.com/vagrod/zara-rust/wiki/Controlling-player-status).
 
-## Actualize the environment
+## Actualize the environment (optional)
 It you have dynamic environment, be sure to [tell Zara when weather changes](https://github.com/vagrod/zara-rust/wiki/Controlling-weather).
