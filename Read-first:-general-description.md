@@ -1,4 +1,4 @@
-Zara consists of a number of "submodules": some are built-in, and some are optional and can be added or removed at any time.\
+Zara consists of a number of "submodules": some are built-in, some are optional, and some can be added or removed at any time.\
 The core "entry point" is [ZaraController](https://github.com/vagrod/zara-rust/blob/master/zara/src/lib.rs). It consists of:
 - [health](https://github.com/vagrod/zara-rust/tree/master/zara/src/health) subcontroller
 - [body](https://github.com/vagrod/zara-rust/tree/master/zara/src/body) subcontroller
