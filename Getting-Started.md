@@ -43,9 +43,8 @@ To create an instance of Zara with default environment, use this:
 let person = zara::ZaraController::new(events_listener);
 ```
 
-## Registering monitors
-Now you can define which [disease monitors](https://github.com/vagrod/zara-rust/wiki/Disease-Monitors), [inventory monitors](https://github.com/vagrod/zara-rust/wiki/Inventory-Monitors) and [side effects monitors](https://github.com/vagrod/zara-rust/wiki/Side-effects-Monitors) to add to this particular instance of Zara.\
-You can also register crafting recipes and clothes groups at this stage -- if you need to.
+## Registering monitors (optional)
+Now you can define which [disease monitors](https://github.com/vagrod/zara-rust/wiki/Disease-Monitors), [inventory monitors](https://github.com/vagrod/zara-rust/wiki/Inventory-Monitors) and [side effects monitors](https://github.com/vagrod/zara-rust/wiki/Side-effects-Monitors) to add to this particular instance of Zara.
 
 ## Progressing Zara state
 You need to call `update` method **every frame** for every Zara instance and pass `frame_time` parameter to it. `frame_time` is a measure of time, in real seconds, that are elapsed since last `update` call.
@@ -57,8 +56,11 @@ person.update(frame_time);
 ## Progressing game time
 You must [progress game time](https://github.com/vagrod/zara-rust/wiki/Game-Time) **every frame**.
 
-## Setting up crafting
+## Setting up crafting (optional)
 Now you can register your crafting recipes as described [here](https://github.com/vagrod/zara-rust/wiki/Register-crafting-combinations).
+
+## Registering clothes groups (optional)
+Also at this stage you can register any clothes groups, if you have any -- as described [here](https://github.com/vagrod/zara-rust/wiki/Register-clothes-groups).
 
 ## Actualize player state
 Zara needs to know, what player is doing at every game moment, so you need to make sure to [pass to Zara always actual player state data](https://github.com/vagrod/zara-rust/wiki/Controlling-player-status).
