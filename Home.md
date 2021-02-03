@@ -3,6 +3,7 @@ Welcome to the zara-rust wiki!
 [Read first: general description](https://github.com/vagrod/zara-rust/wiki/Read-first:-general-description)
 
 [Getting started](https://github.com/vagrod/zara-rust/wiki/Getting-Started)\
+[Pausing Zara](https://github.com/vagrod/zara-rust/wiki/Pausing-Zara)\
 [About game time](https://github.com/vagrod/zara-rust/wiki/Game-Time)\
 [Controlling weather options](https://github.com/vagrod/zara-rust/wiki/Controlling-weather)\
 [Controlling player status](https://github.com/vagrod/zara-rust/wiki/Controlling-player-status)\
