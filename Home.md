@@ -1,6 +1,6 @@
 Welcome to the zara-rust wiki!
 
-This wiki is for product that is in very early stage of development. 
+[Read first: general description](https://github.com/vagrod/zara-rust/wiki/Read-first:-general-description)
 
 [Getting started](https://github.com/vagrod/zara-rust/wiki/Getting-Started)\
 [About game time](https://github.com/vagrod/zara-rust/wiki/Game-Time)\
@@ -13,6 +13,7 @@ This wiki is for product that is in very early stage of development.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[How to build crafting combination (recipe)](https://github.com/vagrod/zara-rust/wiki/Build-a-crafting-recipe)\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Registering crafting combinations in Zara](https://github.com/vagrod/zara-rust/wiki/Register-crafting-combinations)\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Finding crafting combinations](https://github.com/vagrod/zara-rust/wiki/Finding-crafting-combinations)\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Executing crafting combinations](https://github.com/vagrod/zara-rust/wiki/Executing-crafting-combinations)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Consumables](https://github.com/vagrod/zara-rust/wiki/Consumables)\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Spoilable consumables](https://github.com/vagrod/zara-rust/wiki/Spoilable-consumables)\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[How to eat or drink?](https://github.com/vagrod/zara-rust/wiki/How-to-eat-or-drink)\
