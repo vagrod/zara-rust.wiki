@@ -11,3 +11,10 @@ player.health.blood_regain_rate.set(value);
 ```
 
 Value is in `0..100` percents per game second. Default value is `0.006`.
+
+To control oxygen regain rate, adjust this value:
+``` rust
+player.health.oxygen_regain_rate.set(value);
+```
+
+Value is in `0..100` percents per game second. Default value is `0.05`.
