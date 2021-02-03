@@ -10,6 +10,7 @@ Welcome to the zara-rust wiki!
 [How to control regain rates](https://github.com/vagrod/zara-rust/wiki/Changing-regain-rates)\
 [Inventory](https://github.com/vagrod/zara-rust/wiki/Inventory)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Implementing inventory items](https://github.com/vagrod/zara-rust/wiki/Implementing-inventory-items)\
+&nbsp;&nbsp;&nbsp;&nbsp;[Using (wasting) inventory items](https://github.com/vagrod/zara-rust/wiki/Using-inventory-items)\
 &nbsp;&nbsp;&nbsp;&nbsp;Crafting\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[How to build crafting combination (recipe)](https://github.com/vagrod/zara-rust/wiki/Build-a-crafting-recipe)\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Registering crafting combinations in Zara](https://github.com/vagrod/zara-rust/wiki/Register-crafting-combinations)\
