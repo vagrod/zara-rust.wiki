@@ -3,7 +3,7 @@ Crafting combination (crafting recipe) described with the `zara::inventory::craf
 You can create it two ways:
 1. By using `CraftingCombination::new` method where you pass the `name` of the resulted item and the `Vec` of `zara::inventory::crafting::ItemInCombination` items. Every `ItemInCombination` contains `item_name` and `count` -- how many items of this kind you need to have to do this combination:
 ``` rust 
-let combination = CraftingCombination::new(String::from("FishingRod"), 
+let combination = CraftingCombination::new(format!("FishingRod"), 
     vec![
 	ItemInCombination::new("Stick", 1),
 	ItemInCombination::new("Liana", 1),
