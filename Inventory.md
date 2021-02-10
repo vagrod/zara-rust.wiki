@@ -27,7 +27,7 @@ let meat = match item.as_any().downcast_ref::<Meat>() {
     Some(m) => m,
     ...
 }
-
+```
 **Do not alter this collection directly, use add_item, remove_item methods, otherwise inventory weight will not be recalculated.**
 
 ## Checking if item exists
@@ -54,9 +54,15 @@ person.inventory.remove_item(item_name);
 ```
 where `item_name` is unique name of an item kind. 
 
-## How to update items count
-To update items count of a particular items kind, call
+## How to waste ("use") items
+If you want to decrease count of a particular item kind, use `use_item` method:
 ``` rust
-person.inventory.change_item_count(item_name, new_count);
+person.inventory.use_item(item_name, amount_to_waste);
 ```
-where `item_name` is unique name of an item kind. This will call `set_count` on the respective item and recalculate total inventory weight.
+where `item_name` is unique name of an item kind. This will call `set_count` on the respective item and recalculate total inventory weight. If item is infinite, nothing will happen. If `amount_to_waste` is greater than `count`, `InventoryUseErr::InsufficientResources` will be returned. If `amount_to_waste` is equal to item's `count`, this item will be removed from the inventory.
+
+## Quickly get weight of a particular item
+Use `get_weight_of` function. It will return weight value or `None` if item is not found.
+
+## Quickly get count of a particular item
+Use `get_count_of` function. It will return count value or `None` if item is not found.
