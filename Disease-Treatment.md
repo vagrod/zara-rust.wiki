@@ -1,0 +1,3 @@
+Disease object can have associated treatment.
+
+This is a struct that implements `DiseaseTreatment` trait that has `on_consumed` and `on_appliance_taken` methods. Those methods will be called every time player eats something or takes an appliance (like injection or bandage). These methods have a `disease` argument -- an instance of an `ActiveDisease` trait that you can use to call `invert` or `invert_back` to start or stop treatment process. Here you also have read-only access to the whole inventory.
