@@ -45,7 +45,15 @@ person.health.unregister_disease_monitor(id);
 You can also get an instance of this monitor using this id:
 ``` rust
 let monitor = match person.helath.disease_monitors.borrow().get(id) {
-    Some(m) => m
+    Some(m) => m,
+    ...
+}
+```
+
+Any disease monitor has `as_any` function that returns this instance as `Any`, allowing you do downcast to the actual type, like
+``` rust
+let monitor = match m.as_any().downcast_ref::<WaterDrainOverTimeSideEffect>() {
+    Some(m) => m,
     ...
 }
 ```
