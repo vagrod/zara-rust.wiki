@@ -16,7 +16,7 @@ pub struct Meat { pub count: usize }
 impl InventoryItem for Meat {
     fn get_count(&self) -> usize { self.count.get() }
     fn set_count(&mut self, new_count: usize) { self.count = new_count; }
-    fn get_name(&self) -> String { String::from("Meat") }
+    fn get_name(&self) -> String { format!("Meat") }
     fn get_total_weight(&self) -> f32 {
         const WEIGHT_PER_UNIT: f32 = 0.4;
 
