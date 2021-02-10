@@ -20,7 +20,7 @@ impl InventoryItem for Meat {
     fn get_total_weight(&self) -> f32 {
         const WEIGHT_PER_UNIT: f32 = 0.4;
 
-        self.count.get() as f32 * WEIGHT_PER_UNIT
+        self.count as f32 * WEIGHT_PER_UNIT
     }
     fn get_is_infinite(&self) -> bool { false }
     fn consumable(&self) -> Option<&dyn ConsumableBehavior> { Some(&MeatConsumableDescription) }
