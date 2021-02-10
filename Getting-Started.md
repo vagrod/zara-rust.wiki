@@ -50,7 +50,7 @@ Now you can define which [disease monitors](https://github.com/vagrod/zara-rust/
 Now you can register your crafting recipes as described [here](https://github.com/vagrod/zara-rust/wiki/Register-crafting-combinations).
 
 ## Registering clothes groups (optional)
-Also at this stage you can register any clothes groups, if you have any -- as described [here](https://github.com/vagrod/zara-rust/wiki/Register-clothes-groups).
+Also at this stage you can register any clothes groups, if you have any -- as described [here](https://github.com/vagrod/zara-rust/wiki/Clothes-groups).
 
 ## Progressing Zara state
 You need to call `update` method **every frame** for every Zara instance and pass `frame_time` parameter to it. `frame_time` is a measure of time, in real seconds, that are elapsed since last `update` call.
