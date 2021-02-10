@@ -11,3 +11,4 @@ To remove body appliance, call
 ``` rust
 person.remove_appliance(item_name, body_part)
 ```
+This call will not add this appliance item back to the inventory.
