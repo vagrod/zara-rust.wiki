@@ -48,7 +48,7 @@ zara::inv_infinite!(NeedleAndThread, "Needle And Thread", 115.);
 ```
 
 ### Consumable items (foods, pills and drinks)
-`inv_item_cons!` - implements inventory item, like above, but with a consumable option set:
+`inv_item_cons!` - implements inventory item, like above, but with a [consumable option](https://github.com/vagrod/zara-rust/wiki/Consumables) set:
 ``` rust
 pub struct Meat { pub count: usize }
 zara::inv_item_cons!(Meat, "Meat", 351., Some(&MeatConsumableOption));
