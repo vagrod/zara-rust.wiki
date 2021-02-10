@@ -27,7 +27,7 @@ zara::disease!(Flu, "Flu",
     ]
 );
 ```
-Disease consists of N stages, and each one has its own target parameters and timing.
+Disease consists of N stages, and each one has its own target parameters and timing. The only rule here -- stages must go from initial to critical, but it does not matter if stages will have gaps. For example, disease can start with `Worrying` stage, or can have only `Progressing` and `Critical` stages.
 
 This example shows how to use `zara::disease!` macros to simplify the process, but you can implement `Disease` trait directly. In this case code above will look like that:
 ``` rust
