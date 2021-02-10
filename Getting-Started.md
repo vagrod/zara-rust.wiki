@@ -6,7 +6,7 @@ struct ZaraEventsListener;
 impl Listener for ZaraEventsListener {
     fn notify(&mut self, event: &Event) {
         match event {
-            Event::ItemConsumed {item} => {
+            Event::ItemConsumed(item) => {
                 println!("Item {} consumed", item.name);
             },
             Event::WokeUp => {
