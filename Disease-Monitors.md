@@ -54,7 +54,7 @@ let monitor = match person.helath.disease_monitors.borrow().get(id) {
 
 Any disease monitor has `as_any` function that returns this instance as `Any`, allowing you do downcast to the actual type, like
 ``` rust
-let monitor = match m.as_any().downcast_ref::<HypothermiaDiseaseMonitor>() {
+let monitor = match m.as_any().downcast_ref::<FluMonitor>() {
     Some(m) => m,
     ...
 }
