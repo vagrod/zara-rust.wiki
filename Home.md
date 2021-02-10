@@ -22,6 +22,7 @@ Welcome to the zara-rust wiki!
 &nbsp;&nbsp;&nbsp;&nbsp;[Inventory monitors](https://github.com/vagrod/zara-rust/wiki/Inventory-Monitors)\
 Diseases\
 &nbsp;&nbsp;&nbsp;&nbsp;[Declaring a disease](https://github.com/vagrod/zara-rust/wiki/Declaring-a-Disease)\
+&nbsp;&nbsp;&nbsp;&nbsp;[Disease treatment](https://github.com/vagrod/zara-rust/wiki/Disease-Treatment)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Spawning a disease](https://github.com/vagrod/zara-rust/wiki/Spawning-a-Disease)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Disease monitors](https://github.com/vagrod/zara-rust/wiki/Disease-Monitors)\
 [Side effects monitors](https://github.com/vagrod/zara-rust/wiki/Side-effects-Monitors)\
