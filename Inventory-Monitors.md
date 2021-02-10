@@ -22,3 +22,20 @@ This gives you `id` of this registration that you can use later to unregister th
 ``` rust
 person.inventory.unregister_monitor(id);
 ```
+
+## Working with instance
+You can also get an instance of this monitor using this id:
+``` rust
+let monitor = match person.inventory.inventory_monitors.borrow().get(id) {
+    Some(m) => m,
+    ...
+}
+```
+
+Any inventory monitor has `as_any` function that returns this instance as `Any`, allowing you do downcast to the actual type, like
+``` rust
+let monitor = match m.as_any().downcast_ref::<FoodSpoilingInventoryMonitor>() {
+    Some(m) => m,
+    ...
+}
+```
