@@ -9,7 +9,7 @@ This trait has a number of functions:
 - `consumable`: optional component that can have a value of `zara::inventory::ConsumableDescription` trait object that marks this item kind as a [consumable](https://github.com/vagrod/zara-rust/wiki/Consumables) and describes properties of this item as a food or water of some sort
 - `appliance`: optional component that can have a value of `zara::inventory::ApplianceDescription` trait object that marks this item kind as an [appliance](https://github.com/vagrod/zara-rust/wiki/Appliances) and describes properties of this item as an appliance (like injection or bandage)
 - `clothes`: optional component that can have a value of `zara::inventory::ClothesDescription` trait object that marks this item kind as a [clothes](https://github.com/vagrod/zara-rust/wiki/Clothes) and describes properties of this item as clothes item
-- `as_any`:: allows you to downcast inventory item to its actual type.
+- `as_any`: allows you to downcast inventory item to its actual type.
 
 ``` rust
 pub struct Meat { pub count: usize }
