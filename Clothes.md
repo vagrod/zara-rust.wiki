@@ -17,3 +17,10 @@ person.take_off_clothes(clothes_item_name);
 ```
 
 Clothes items can be grouped into the [clothes groups](https://github.com/vagrod/zara-rust/wiki/Clothes-groups) that can give extra cold- and water-resistance.
+
+## Access clothes
+To access clothes, use `clothes` collection
+``` rust
+person.body.clothes.borrow()...
+```
+This is a list of inventory items names.
