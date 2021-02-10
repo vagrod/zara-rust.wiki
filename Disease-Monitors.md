@@ -42,6 +42,8 @@ This gives you `id` of this registration that you can use later to unregister th
 ``` rust
 person.health.unregister_disease_monitor(id);
 ```
+
+## Working with instance
 You can also get an instance of this monitor using this id:
 ``` rust
 let monitor = match person.helath.disease_monitors.borrow().get(id) {
