@@ -38,12 +38,13 @@ Zara has a number of macros to help you write less code for your inventory:
 ``` rust
 pub struct Knife { pub count: usize }
 zara::inv_item!(Knife, "Knife", 432.);
+```
 
 ### Infinite items
 `inv_infinite!` - implements infinite inventory item trait. Count of this item will never be affected, and it will always return `true` for all resources checks. It receives item type, item (kind) name and item weight:
+``` rust
 pub struct NeedleAndThread { pub count: usize }
 zara::inv_infinite!(NeedleAndThread, "Needle And Thread", 115.);
-
 ```
 
 ### Consumable items (foods, pills and drinks)
