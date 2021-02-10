@@ -32,4 +32,6 @@ Diseases\
 &nbsp;&nbsp;&nbsp;&nbsp;[Disease monitors](https://github.com/vagrod/zara-rust/wiki/Disease-Monitors)\
 [Side effects monitors](https://github.com/vagrod/zara-rust/wiki/Side-effects-Monitors)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Built-in side effects](https://github.com/vagrod/zara-rust/wiki/Built-in-side-effects)\
-[Sleeping](https://github.com/vagrod/zara-rust/wiki/Sleeping)
+[Sleeping](https://github.com/vagrod/zara-rust/wiki/Sleeping)\
+[Medical agents](https://github.com/vagrod/zara-rust/wiki/Medical-Agents)\
+[Saving and Loading Zara state](https://github.com/vagrod/zara-rust/wiki/State-Management)
