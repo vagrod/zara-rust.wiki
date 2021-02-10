@@ -74,7 +74,7 @@ zara::inv_spoil!(
 );
 ```
 
-### Appliances
+### Appliances (injections, bandages, splints, etc.)
 `inv_item_appl!` - implements appliance inventory item.
 ``` rust
 pub struct SyringeOfMorphine { pub count: usize }
