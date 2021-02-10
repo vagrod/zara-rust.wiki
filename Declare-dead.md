@@ -3,4 +3,4 @@ Zara can declare instance dead when death probability of a disease of injury sta
 ``` rust
 person.declare_dead();
 ```
-If `is_alive()` is `false`, any method calls on this instance will fail with `Err`.
+If `is_alive()` is `false`, any methods calls on this instance will fail with `Err`.
