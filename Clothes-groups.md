@@ -26,3 +26,10 @@ person.body.register_clothes_groups(
 `zara::body::ClothesGroupBuilder` allows you to easily describe clothes group: how much bonus water- and cold-resistance it gives, and which items are defining it.
 
 To the `.include` method you must pass an array of `inventory item name`-`ClothesDescription` pairs. More on clothes inventory items [here](https://github.com/vagrod/zara-rust/wiki/Implementing-inventory-items).
+
+## Checking for clothes group
+To see if player is wearing a set of clothes that is matching one of registered clothes groups, use
+``` rust
+person.body.clothes_group()
+```
+It will return clothes group data or `None` if there is no match.
