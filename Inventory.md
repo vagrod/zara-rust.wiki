@@ -69,3 +69,9 @@ Use `get_weight_of` function. It will return weight value or `None` if item is n
 
 ## Quickly get count of a particular item
 Use `get_count_of` function. It will return count value or `None` if item is not found.
+
+## Forcing inventory to recalculate its weight
+To do that, call
+``` rust
+person.inventory.recalculate_weight();
+```
