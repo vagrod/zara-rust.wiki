@@ -14,7 +14,7 @@ This trait has a number of functions:
 ``` rust
 pub struct Meat { pub count: usize }
 impl InventoryItem for Meat {
-    fn get_count(&self) -> usize { self.count.get() }
+    fn get_count(&self) -> usize { self.count }
     fn set_count(&mut self, new_count: usize) { self.count = new_count; }
     fn get_name(&self) -> String { format!("Meat") }
     fn get_total_weight(&self) -> f32 {
