@@ -66,6 +66,7 @@ impl Disease for Flu {
 
 ## Declaring treatment
 Disease can have a treatment object attached to it. This is a struct that implements `DiseaseTreatment` trait that has `on_consumed` and `on_appliance_taken` methods. Those methods will called every time player eats something or takes an appliance (like injection or bandage). These methods have a `disease` argument -- an instance of an `ActiveDisease` trait that you can use to call `invert` or `invert_back` to start or stop treatment process. Here you also have read-only access to the whole inventory.
+More on it [here](https://github.com/vagrod/zara-rust/wiki/Disease-Treatment).
 
 Any disease has `as_any` function that returns this instance as `Any`, allowing you do downcast to the actual type, like
 ``` rust
