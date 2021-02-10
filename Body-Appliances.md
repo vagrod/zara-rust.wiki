@@ -1,6 +1,6 @@
 Body appliances can be anything like bandages or splints. These are things that stay on a body after being applied.
 
-After the `take_appliance` call with an item that implements `ApplianceDescription` trait with `is_body_appliance` `true`, player's `appliances` collection will be altered to display this appliance.
+After the `take_appliance` call with an item that implements `ApplianceDescription` trait with `is_body_appliance` `true`, player's `appliances` collection will be altered to display this appliance. You can access this information at any time:
 ``` rust
 person.body.appliances.borrow()...
 ```
