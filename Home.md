@@ -21,6 +21,8 @@ Welcome to the zara-rust wiki!
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[How to eat or drink?](https://github.com/vagrod/zara-rust/wiki/How-to-eat-or-drink)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Clothes](https://github.com/vagrod/zara-rust/wiki/Clothes)\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Clothes Groups](https://github.com/vagrod/zara-rust/wiki/Clothes-groups)\
+&nbsp;&nbsp;&nbsp;&nbsp;[Appliances](https://github.com/vagrod/zara-rust/wiki/Appliances)\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Body appliances](https://github.com/vagrod/zara-rust/wiki/Body-Appliances)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Inventory monitors](https://github.com/vagrod/zara-rust/wiki/Inventory-Monitors)\
 Diseases\
 &nbsp;&nbsp;&nbsp;&nbsp;[Declaring a disease](https://github.com/vagrod/zara-rust/wiki/Declaring-a-Disease)\
