@@ -2,7 +2,7 @@ Consumables are [inventory items](https://github.com/vagrod/zara-rust/wiki/Inven
 This trait describes properties of the item as a consumable:
 ``` rust
 struct MeatConsumableDescription;
-impl ConsumableBehavior for MeatItem {
+impl ConsumableBehavior for MeatConsumableDescription {
     fn is_food(&self) -> bool { true }
     fn is_water(&self) -> bool { false }
     fn water_gain_per_dose(&self) -> f32 { 6.1 }
