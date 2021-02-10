@@ -24,3 +24,10 @@ To access clothes, use `clothes` collection
 person.body.clothes.borrow()...
 ```
 This is a list of inventory items names.
+
+## Get the total resistance levels
+To get final value of cold- and water-resistances of a player, call
+``` rust
+person.body.total_cold_resistance();
+person.body.total_water_resistance();
+```
