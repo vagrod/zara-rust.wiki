@@ -25,11 +25,11 @@ It has two methods, `check` and `on_consumed`.
 To do that, you have access to the `Health` object that has method `spawn_disease`:
 ``` rust
 health.spawn_disease(
-    Box::new(Flu::new()),
+    Box::new(Flu),
     game_time.add_minutes(60)
 );
 ```
-This will spawn a new `Flu` that will activate in `60` game minutes.
+This will spawn a new `Flu` that will activate in `60` game minutes. `Flu` is a struct that implements `Disease` trait.
 
 ## Registering disease monitors
 In order for a disease monitor to work, you need to register it. You can decide which monitors you want to register for each Zara instance. Just call `register_disease_monitor` method and pass an instance of your monitor:
