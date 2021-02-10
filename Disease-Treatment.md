@@ -9,14 +9,14 @@ To make disease get worse again, you must invert it back, to "flip" the flow of 
                                                         current time
                                                         (Worrying 5%)
 ```
-After the inversion:
+After the inversion (after `invert` call):
 ```
 |Critical------------->|Worrying----------->|Progressing--------------->|InitialStage----------->|Cured
                                          ^
                                     current time
                                    (Worrying 95%)
 ```
-After another inversion:
+After another inversion (after `invert_back` call):
 ```
 |InitialStage------------->|Progressing----------->|Worrying--------------->|Critical...
                                                              ^
