@@ -43,7 +43,7 @@ You can implement new item types by implementing trait `zara::inventory::items::
 ## How to add items to the inventory
 You must create an instance of inventory item and call `add_item`:
 ``` rust
-let item = Box::new(MeatItem { count: Cell::new(0) });
+let item = Box::new(Meat { count: 1 });
 person.inventory.add_item(item);
 ```
 
