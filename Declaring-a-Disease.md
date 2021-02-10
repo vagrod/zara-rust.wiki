@@ -57,5 +57,14 @@ impl Disease for Flu {
                     .will_last_forever()
             .build()
     }
+    fn as_any(&self) -> &dyn Any { self }
+}
+```
+
+Any disease has `as_any` function that returns this instance as `Any`, allowing you do downcast to the actual type, like
+``` rust
+let flu = match disease.as_any().downcast_ref::<Flu>() {
+    Some(m) => m,
+    ...
 }
 ```
