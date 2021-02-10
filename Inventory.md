@@ -16,9 +16,18 @@ This value is cached, so you can use it frequently. This value is a sum of all i
 To access collection of inventory items directly, use the `items` field. In order to do anything with it, you must borrow the collection:
 ``` rust
 let b = person.inventory.items.borrow();
-let item = b.get("Meat").unwrap();
+let meat = match b.get("Meat") {
+    Some(item) => item,
+    ...
+}
 ```
-In this example `item` will contain boxed instance of the item.\
+Every inventory item has `as_any` function that returns this instance as `Any`, allowing you do downcast to the actual type, like
+``` rust
+let meat = match item.as_any().downcast_ref::<Meat>() {
+    Some(m) => m,
+    ...
+}
+
 **Do not alter this collection directly, use add_item, remove_item methods, otherwise inventory weight will not be recalculated.**
 
 ## Checking if item exists
