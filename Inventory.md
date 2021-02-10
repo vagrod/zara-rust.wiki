@@ -10,7 +10,7 @@ To access total inventory weight (in grams), call
 ``` rust
 let weight = person.inventory.get_weight();
 ```
-This value is cached, so you can use it frequently. This value is a sum of all inventory items minus weight of [clothes](https://github.com/vagrod/zara-rust/wiki/Clothes) character is wearing at that moment.
+This value is cached, so you can use it frequently. This value is a sum of all inventory items weights minus weight of [clothes](https://github.com/vagrod/zara-rust/wiki/Clothes) character is wearing at that moment.
 
 ## Accessing inventory items
 To access collection of inventory items directly, use the `items` field. In order to do anything with it, you must borrow the collection:
