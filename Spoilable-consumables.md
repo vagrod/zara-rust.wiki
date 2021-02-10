@@ -2,7 +2,7 @@ To mark [consumable](https://github.com/vagrod/zara-rust/wiki/Consumables) spoil
 
 ``` rust
 struct MeatSpoilingDescription;
-impl SpoilingBehavior for MeatItem {
+impl SpoilingBehavior for MeatSpoilingDescription {
     fn fresh_poisoning_chance(&self) -> usize { 2 }
     fn spoil_poisoning_chance(&self) -> usize { 15 }
     fn spoil_time(&self) -> GameTimeC { GameTimeC { day: 0, hour: 2, minute: 30, second: 0. } }
