@@ -38,7 +38,7 @@ impl DiseaseTreatment for Flu {
         disease.invert_back(game_time); // activate disease again
     }
 
-    fn on_appliance_taken(&self, game_time: &GameTimeC, _item: &ApplianceC, _body_part: BodyPart, _active_stage: &ActiveStage, _disease: &ActiveDisease, _inventory_items: &HashMap<String, Box<dyn InventoryItem>>) {
+    fn on_appliance_taken(&self, game_time: &GameTimeC, item: &ApplianceC, body_part: BodyPart, active_stage: &ActiveStage, disease: &ActiveDisease, inventory_items: &HashMap<String, Box<dyn InventoryItem>>) {
         // some logic here ...
     }
 }
