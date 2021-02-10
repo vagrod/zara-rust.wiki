@@ -14,6 +14,7 @@ Welcome to the zara-rust wiki!
 &nbsp;&nbsp;&nbsp;&nbsp;Crafting\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[How to build crafting combination (recipe)](https://github.com/vagrod/zara-rust/wiki/Build-a-crafting-recipe)\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Registering crafting combinations in Zara](https://github.com/vagrod/zara-rust/wiki/Register-crafting-combinations)\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Checking for resources availability](https://github.com/vagrod/zara-rust/wiki/Crafting-resources-availability)\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Finding crafting combinations](https://github.com/vagrod/zara-rust/wiki/Finding-crafting-combinations)\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Executing crafting combinations](https://github.com/vagrod/zara-rust/wiki/Executing-crafting-combinations)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Consumables](https://github.com/vagrod/zara-rust/wiki/Consumables)\
