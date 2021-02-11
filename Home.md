@@ -30,6 +30,10 @@ Diseases\
 &nbsp;&nbsp;&nbsp;&nbsp;[Disease treatment](https://github.com/vagrod/zara-rust/wiki/Disease-Treatment)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Spawning a disease](https://github.com/vagrod/zara-rust/wiki/Spawning-a-Disease)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Disease monitors](https://github.com/vagrod/zara-rust/wiki/Disease-Monitors)\
+Injuries\
+&nbsp;&nbsp;&nbsp;&nbsp;[Declaring an injury](https://github.com/vagrod/zara-rust/wiki/Declaring-an-Injury)\
+&nbsp;&nbsp;&nbsp;&nbsp;[Injury treatment](https://github.com/vagrod/zara-rust/wiki/Injury-Treatment)\
+&nbsp;&nbsp;&nbsp;&nbsp;[Spawning an injury](https://github.com/vagrod/zara-rust/wiki/Spawning-an-Injury)\
 [Side effects monitors](https://github.com/vagrod/zara-rust/wiki/Side-effects-Monitors)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Built-in side effects](https://github.com/vagrod/zara-rust/wiki/Built-in-side-effects)\
 [Medical agents](https://github.com/vagrod/zara-rust/wiki/Medical-Agents)\
