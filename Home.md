@@ -39,6 +39,9 @@
 [Appliances](https://github.com/vagrod/zara-rust/wiki/Appliances)\
 [Body appliances](https://github.com/vagrod/zara-rust/wiki/Body-Appliances)
 
+[Warmth level](https://github.com/vagrod/zara-rust/wiki/Warmth-level)\
+[Wetness level](https://github.com/vagrod/zara-rust/wiki/Wetness-level)
+
 ### Diseases and treatment
 [Declaring a disease](https://github.com/vagrod/zara-rust/wiki/Declaring-a-Disease)\
 [Disease treatment](https://github.com/vagrod/zara-rust/wiki/Disease-Treatment)\
