@@ -14,7 +14,8 @@
 [About game time](https://github.com/vagrod/zara-rust/wiki/Game-Time)\
 [Controlling weather options](https://github.com/vagrod/zara-rust/wiki/Controlling-weather)\
 [Controlling player status](https://github.com/vagrod/zara-rust/wiki/Controlling-player-status)\
-[How to control regain rates](https://github.com/vagrod/zara-rust/wiki/Changing-regain-rates)
+[How to control regain rates](https://github.com/vagrod/zara-rust/wiki/Changing-regain-rates)\
+[Zara game events](https://github.com/vagrod/zara-rust/wiki/Game-events)
 
 ### Inventory and crafting
 [About the Inventory](https://github.com/vagrod/zara-rust/wiki/Inventory)\
