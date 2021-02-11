@@ -24,6 +24,7 @@ After that, create an instance of the `events listener`. It will be passed to th
 // Instantiate our events listener
 let events_listener = ZaraEventsListener;
 ```
+Complete list of all supported game events you can see [here](https://github.com/vagrod/zara-rust/wiki/Game-events).
 
 ## Initializing Zara instance
 Zara can be initialized using the pre-defined [environment](https://github.com/vagrod/zara-rust/wiki/Environment), or with the default one.\
