@@ -84,7 +84,7 @@ impl Disease for Flu {
             // ... and so on
     }
     fn get_treatment(&self) -> Option<Box<dyn DiseaseTreatment>> {
-        Some(FluTreatment)
+        Some(Box::new(FluTreatment))
     }
     fn as_any(&self) -> &dyn Any { self }
 }
