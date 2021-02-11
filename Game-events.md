@@ -1,0 +1,50 @@
+As described [here](https://github.com/vagrod/zara-rust/wiki/Getting-Started), you register the events listener object that contains `notify` method that is being called every time Zara fires an event.
+
+Supported events are:
+- `SleepStarted(f32)`: When sleep is started. Parameter is duration, in game hours.
+- `WokeUp`: When woke up
+- `StaminaDrained`: When stamina level is less than 5%
+- `OxygenDrained`: When oxygen level is less than 5%
+- `BloodDrained`: When blood level is less than 5%
+- `FoodDrained`: When food level is less than 5%
+- `WaterDrained` When water level is less than 5%
+- `Tired`: When fatigue level is more than 70%
+- `Exhausted`: When fatigue level is more than 90%
+- `MedicalAgentActivated(String)`: When medical agent is getting activated. Parameter is medical agent unique name
+- `MedicalAgentDeactivated(String)`: When medical agent is getting de-activated. Parameter is medical agent unique name
+- `MedicalAgentDoseReceived(String, String)`: When medical agent receives a new dose. Parameters are medical agent unique name and appliance item unique name
+- `BodyApplianceOn(String, BodyPart)`: When body appliance is put on. Parameters are appliance item unique name and body part
+- `BodyApplianceOff(String, BodyPart)`: When body appliance is taken off. Parameters are appliance item unique name and body part
+- `ClothesOn(String)`: When clothes item is put on. Parameter is clothes item unique name
+- `ClothesOff(String)`: When clothes item is taken off. Parameter is clothes item unique name
+- `DeathFromDisease(String)`: When disease stage death chance is satisfied. Parameter is disease unique name
+- `DeathFromInjury(String, BodyPart)`: When injury stage death chance is satisfied. Parameters are injury unique name and body part
+- `DiseaseSpawned(String)`: When disease is spawned or scheduled. Parameter is unique disease name
+- `DiseaseRemoved(String)`: When disease is removed. Parameter is unique disease name
+- `DiseaseSelfHealStarted(String)`: When disease starts self-healing process. Parameter is unique disease name
+- `DiseaseInverted(String)`: When disease chain is inverted. Parameter is unique disease name
+- `DiseaseResumed(String)`: When disease chain is inverted back. Parameter is unique disease name
+- `DiseaseExpired(String)`: When disease passed its lifetime. Parameter is unique disease name
+- `InjurySpawned(String, BodyPart)`: When injury is spawned or scheduled. Parameters are unique injury name and body part
+- `InjuryRemoved(String, BodyPart)`: When injury is removed. Parameters are unique injury name and body part
+- `InjurySelfHealStarted(String, BodyPart)`: When injury starts self-healing process. Parameters are unique injury name and body part
+- `InjuryInverted(String, BodyPart)`: When injury chain is inverted. Parameters are unique injury name and body part
+- `InjuryResumed(String, BodyPart)`: When injury chain is inverted back. Parameters are unique injury name and body part
+- `InjuryExpired(String, BodyPart)`: When injury passed its lifetime. Parameters are unique injury name and body part
+- `BloodLossStopped(String, BodyPart)`: When injury blood loss forcibly stopped. Parameters are unique injury name and body part
+- `BloodLossResumed(String, BodyPart)`: When injury blood loss forcibly resumed. Parameters are unique injury name and body part
+- `ItemConsumed(ConsumableC)`: When item is consumed. Parameter is consumable option description
+- `ApplianceTaken(ApplianceC, BodyPart)`: When appliance is taken (like injection or bandage). Parameters are appliance option description and body part
+- `InventoryItemAdded(String)`: When inventory item is added. Parameter is item unique name
+- `InventoryItemRemoved(String)`: When inventory item is removed. Parameter is item unique name
+- `CraftingCombinationExecuted(String)`: When inventory crafting combination successfully executed. Parameter is combination unique key
+- `InventoryWeightChanged(f32, f32)`: When inventory weight has changed. Parameters are old and new weight values (in grams)
+- `InventoryItemUsedAll(String, usize)`: When inventory item is used (wasted) completely and removed from the inventory. Parameters are unique item name and amount of items of this kind used
+- `InventoryItemUsedPartially(String, usize)`: When inventory item is used (wasted) partially. Parameters are unique item name and amount of items of this kind used
+- `HighBloodPressureDanger`: When blood pressure is too high
+- `LowBloodPressureDanger`: When blood pressure is too low
+- `HighHeartRateDanger`: When heart rate is too high
+- `LowHeartRateDanger`: When heart rate is too low
+- `HighBodyTemperatureDanger`: When body temperature is too high
+- `LowBodyTemperatureDanger`: When body temperature is too low
+- `DeclaredDead`: When character forcibly declared dead
