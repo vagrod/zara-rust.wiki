@@ -41,7 +41,7 @@ person.health.medical_agents.agents.borrow()...
 ```
 Every agent has a number of properties:
 - `is_active`: returns if this agent is active now in the blood
-- `last_dose_end_time`: returns game time when the last received dose will end its effects
+- `last_dose_end_time`: returns game time when the last received dose will loose its effects
 - `percent_of_presence`: linear representation of agent's lifetime value (0..100)
 - `percent_of_activity`: how active this agent in the blood is (0..100)\
 Basically, `percent_of_activity = activation_curve.evaluate(percent_of_presence)`.
