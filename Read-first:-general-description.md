@@ -30,6 +30,7 @@ add to it all inventory monitors (if any)
 ```
 and then
 ```
+progress game time in some way every frame
 call update method on this instance every frame
 ```
 Adjust environment properties and player status any time they need to be changed (tell Zara that character starts running or swimming, that wind speed changed, or rain started -- and so on).
