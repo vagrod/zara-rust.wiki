@@ -10,7 +10,7 @@ zara::injury!(Cut, "Cut", Some(Box::new(CutTreatment)),
                     .stamina(0.2)
                     .blood_level(0.08)
                 .deadly()
-                    .with_chance_of_death(0)
+                    .with_chance_of_death(1)
                 .will_reach_target_in(0.3)
                 .will_end()
             .build(),
@@ -42,7 +42,7 @@ impl Injury for Cut {
                     .stamina(0.2)
                     .blood_level(0.08)
                 .deadly()
-                    .with_chance_of_death(0)
+                    .with_chance_of_death(1)
                 .will_reach_target_in(0.3)
                 .will_end()
             .build(),
