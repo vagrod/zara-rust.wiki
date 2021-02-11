@@ -15,6 +15,7 @@ person.body.register_clothes_groups(
                     vec![
                         ("Pants", Box::new(PantsClothes)),
                         ("Jacket", Box::new(JacketClothes)),
+                        // ... and so on
                     ]
                 )
             .build(),
