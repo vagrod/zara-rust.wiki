@@ -9,3 +9,5 @@ Will increase player's fatigue value according to the time he last slept and for
 Will permanently drain player's food level over time. Use `new` method to create.
 - `WaterDrainOverTimeSideEffect`\
 Will permanently drain player's water level over time. Use `new` method to create.
+- `UnderwaterSideEffect`\
+Will gradually decrease player's oxygen level and stamina when under water. Will also affect fatigue, blood pressure and heart rate.
