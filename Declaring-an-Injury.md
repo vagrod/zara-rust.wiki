@@ -33,7 +33,7 @@ This example shows how to use `zara::injury!` macros to simplify the process, bu
 ``` rust
 pub struct Flu;
 impl Injury for Cut {
-    fn get_name(&self) -> String { format!("Flu") }
+    fn get_name(&self) -> String { format!("Cut") }
     fn get_stages(&self) -> Vec<StageDescription> {
         StageBuilder::start()
             .build_for(StageLevel::InitialStage)
