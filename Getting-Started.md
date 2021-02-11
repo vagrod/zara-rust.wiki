@@ -49,6 +49,9 @@ Now you can define which [disease monitors](https://github.com/vagrod/zara-rust/
 ## Setting up crafting (optional)
 Now you can register your crafting recipes as described [here](https://github.com/vagrod/zara-rust/wiki/Register-crafting-combinations).
 
+## Registering medical agents (optional)
+You can also register your medical agents as described [here](https://github.com/vagrod/zara-rust/wiki/Medical-Agents).
+
 ## Registering clothes groups (optional)
 Also at this stage you can register any clothes groups, if you have any -- as described [here](https://github.com/vagrod/zara-rust/wiki/Clothes-groups).
 
