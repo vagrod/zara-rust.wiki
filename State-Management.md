@@ -63,6 +63,7 @@ for (_, state) in &self.injuries {
     person.health.restore_injury(state, injury);
 }
 ```
+If your disease/injury struct not holding any crucial data that needs to be saved, you can pass a new disease/injury instance here.
 
 ## Saving and restoring everything else
 Every disease, injury, disease monitor, inventory monitor, inventory item and side effects monitor has `as_any` function that allows you to downcast their instances from traits to their actual types, so you can access their custom methods to get and restore their state.
