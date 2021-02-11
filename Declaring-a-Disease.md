@@ -46,7 +46,7 @@ This example shows how to use `zara::disease!` macros to simplify the process, b
 ``` rust
 pub struct Flu;
 impl Disease for Flu {
-    fn get_name(&self) -> String { String::from("Flu") }
+    fn get_name(&self) -> String { format!("Flu") }
     fn get_stages(&self) -> Vec<StageDescription> {
         StageBuilder::start()
             .build_for(StageLevel::InitialStage)
