@@ -1,0 +1,4 @@
+Wetness level is bound to the current [environment state](https://github.com/vagrod/zara-rust/wiki/Controlling-weather) and [player state](https://github.com/vagrod/zara-rust/wiki/Controlling-player-status).
+
+If rain intensity is more than `0.05` (in a scale of `0..1`), wetness level start to increase. This rate depends on player's current [clothes water protection level](https://github.com/vagrod/zara-rust/wiki/Clothes). If player's state changes to `is_under_water=true` or `is_swimming=true`, wetness level immediately sets to `100%` and stays there until player's underwater and swimming states change to `false`.\
+When rain ends, and player is not under the water and not swimming, wetness level starts to decrease (player starts to dry). This rate depends on [environment temperature and wind speed](https://github.com/vagrod/zara-rust/wiki/Controlling-weather).
