@@ -5,7 +5,7 @@ struct MeatSpoilingDescription;
 impl SpoilingBehavior for MeatSpoilingDescription {
     fn fresh_poisoning_chance(&self) -> usize { 2 }
     fn spoil_poisoning_chance(&self) -> usize { 15 }
-    fn spoil_time(&self) -> GameTimeC { GameTimeC { day: 0, hour: 2, minute: 30, second: 0. } }
+    fn spoil_time(&self) -> GameTimeC { GameTimeC::new(0, 2, 30, 0.) }
 }
 ```
 This means that this item will spoil in `2 hours 30 minutes` after being picked up fresh, and have `2%` of getting food poisoning when consumed fresh, and `15%` when consumed spoiled.
