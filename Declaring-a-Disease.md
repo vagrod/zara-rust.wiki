@@ -17,7 +17,7 @@ zara::disease!(Flu, "Flu", Some(Box::new(FluTreatment)),
                     .food_level(0.05)
                     .water_level(0.1)
                 .affects_fatigue(5.)
-                .with_chance_of_death(0)
+                .with_chance_of_death(2)
             .build(),
 
         StageBuilder::start()
@@ -62,7 +62,7 @@ impl Disease for Flu {
                     .food_level(0.05)
                     .water_level(0.1)
                 .affects_fatigue(5.)
-                .with_chance_of_death(0)
+                .with_chance_of_death(2)
             .build(),
 
         StageBuilder::start()
