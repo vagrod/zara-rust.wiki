@@ -29,7 +29,7 @@ zara::injury!(Cut, "Cut", Some(Box::new(CutTreatment)),
 ```
 Injury consists of N stages, and each one has its own target parameters and timing. Just like with diseases, the only rule here -- stages must go from initial to critical, but it does not matter if stages will have gaps. For example, injury can start with `Worrying` stage, or can have only `Progressing` and `Critical` stages.
 
-This example shows how to use `zara::injury!` macros to simplify the process, but you can implement `Injury` trait directly. In this case code above will look like that:
+Example above shows how to use `zara::injury!` macros to simplify the process, but you can implement `Injury` trait directly. In this case code above will look like that:
 ``` rust
 pub struct Flu;
 impl Injury for Cut {
