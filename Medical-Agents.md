@@ -34,7 +34,7 @@ person.health.medical_agents...
 ```
 It has methods to get related info:
 - `is_active`: checks if a given medical agent is currently active in a blood
-- `active_count`: returns count of active medical agents at the moment
+- `active_count`: returns count of active medical agents at the moment\
 You also have access to the `agents` collection where you can get an instance of a particular medical agent and check its state:
 ``` rust
 person.health.medical_agents.agents.borrow()...
