@@ -1,13 +1,14 @@
 Inventory monitors can be used to dynamically alter player's inventory as game time progresses. It can be used to control food spoiling or any other case that requires inventory changes over time.
 
 ## Creating inventory monitor
-All you need is to implement `zara::inventory::monitors::InventoryMonitor` trait containing single method:
+All you need is to implement `zara::inventory::monitors::InventoryMonitor` trait containing `check` method, as well as `as_any`:
 ``` rust
 struct SpoiledFoodMonitor;
 impl InventoryMonitor for SpoiledFoodMonitor {
     fn check(&self, inventory: &zara::inventory::Inventory, frame_data: &FrameSummaryC) {
         //... some logic
     }
+    fn as_any(&self) -> &dyn Any { self }
 }
 ```
 This method is called once every real second (more frequently while [sleeping](https://github.com/vagrod/zara-rust/wiki/Sleeping)). It has `frame_data` argument that gives you access to the whole Zara state at this point in time. You can get current [game time](https://github.com/vagrod/zara-rust/wiki/Game-Time), player health status, current weather conditions and much more. With `inventory` argument, you can [alter player's inventory](https://github.com/vagrod/zara-rust/wiki/Inventory) here.
