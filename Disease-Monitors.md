@@ -7,12 +7,18 @@ To define a new disease monitor, you need to create a `struct` that implements `
 struct FluMonitor;
 impl DiseaseMonitor for FluMonitor {
     fn check(&self, health: &Health, frame_data: &FrameSummaryC) {
-        println!("Flu monitor check: {}", frame_data.game_time_delta);
+        // some logic here...
     }
 
     fn on_consumed(&self, health: &Health, game_time: &GameTimeC, item: &ConsumableC) {
-        println!("Flu monitor on consumed: {}", item.name);
+        // some logic here...
     }
+
+    fn on_appliance_taken(&self, health: &Health, game_time: &GameTimeC, item: &ApplianceC, body_part: BodyPart, inventory_items: &HashMap<String, Box<dyn InventoryItem>>) {
+        // some logic here...
+    }
+
+    fn as_any(&self) -> &dyn Any { self }
 }
 ```
 
@@ -20,6 +26,8 @@ It has two methods, `check` and `on_consumed`.
 - `check` method is called once every real second (more frequently while [sleeping](https://github.com/vagrod/zara-rust/wiki/Sleeping)) and provides all necessary information ("snapshot") about Zara instance state at that moment. It is accessible via the `frame_data` argument. You can look at the current [game time](https://github.com/vagrod/zara-rust/wiki/Game-Time), current weather conditions, player health status, his diseases, fatigue, and much more. With this information in hand, you can decide to [spawn a new disease](https://github.com/vagrod/zara-rust/wiki/Spawning-a-Disease).
 
 - `on_consumed` method is called every time player eats or drinks something. It is useful, for example, it you want to spawn food poisoning. This method also has `health` argument; this method has no access to the whole Zara state, and knows only the current [game time](https://github.com/vagrod/zara-rust/wiki/Game-Time) and [item that has been consumed](https://github.com/vagrod/zara-rust/wiki/Consumables).
+
+- `on_appliance_taken` is called every time appliance is being taken (like injection or bandage)
 
 ## How to spawn a disease 
 To do that, you have access to the `Health` object that has method `spawn_disease`:
