@@ -11,7 +11,7 @@ impl InventoryMonitor for SpoiledFoodMonitor {
     fn as_any(&self) -> &dyn Any { self }
 }
 ```
-This method is called once every real second (more frequently while [sleeping](https://github.com/vagrod/zara-rust/wiki/Sleeping)). It has `frame_data` argument that gives you access to the whole Zara state at this point in time. You can get current [game time](https://github.com/vagrod/zara-rust/wiki/Game-Time), player health status, current weather conditions and much more. With `inventory` argument, you can [alter player's inventory](https://github.com/vagrod/zara-rust/wiki/Inventory) here.
+`check` method is called once every real second (more frequently while [sleeping](https://github.com/vagrod/zara-rust/wiki/Sleeping)). It has `frame_data` argument that gives you access to the whole Zara state at this point in time. You can get current [game time](https://github.com/vagrod/zara-rust/wiki/Game-Time), player health status, current weather conditions and much more. With `inventory` argument, you can [alter player's inventory](https://github.com/vagrod/zara-rust/wiki/Inventory) here.
 
 ## How to register an inventory monitor
 To register inventory monitor for a particular Zara instance, call
