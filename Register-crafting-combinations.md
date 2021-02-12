@@ -7,13 +7,13 @@ person.inventory.register_crafting_combinations(
                 .is("SharpenStone", 1)
                 .plus("Stick", 3)
                 .and("Rope", 2)
-            .build(),
+            .build(zara::inv_resullt!(StoneAxe { count: 1 })),
 
         crafting::Builder::start()
             .build_for("LeafHat")
                 .is("Leaf", 30)
                 .and("NeedleAndThread", 1)
-            .build(),
+            .build(zara::inv_resullt!(LeafHat { count: 1 })),
 
         crafting::Builder::start()
             .build_for("FishingRod")
@@ -21,7 +21,7 @@ person.inventory.register_crafting_combinations(
                 .plus("Liana", 1)
                 .plus("Pin", 1)
                 .and("Worm", 2)
-            .build(),
+            .build(zara::inv_resullt!(FishingRod { count: 1 })),
     ]
 );
 ```
