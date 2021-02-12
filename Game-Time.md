@@ -9,3 +9,5 @@ To progress game time, you must call **every frame**
 person.environment.game_time.add_seconds(amount_of_game_seconds);
 ```
 `amount_of_game_seconds` most likely will be calculated like `frame_time * some_multiplier`, where `some_multiplier` controls, how much faster or slower game time progresses in comparison to the real time. `some_multiplier=10.` will make game time tick ten times faster that the real time.
+
+Game time structure has its lighter cousin -- `GameTimeC`. This is the structure you will be working most often with. It is a simple snapshot of a gametime, and is passed to all callback methods in Zara for you to interact.
