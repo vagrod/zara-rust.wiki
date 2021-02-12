@@ -22,7 +22,7 @@ let combination = crafting::Builder::start()
         .and("Worm", 2)
     .build(zara::inv_result!(FishingRod { count: 1 }));
 ```
-`inv_result!` macros just for eye-candy.
+`inv_result!` macros is just for eye-candy.
 
 Both of these approaches will result in a same `CraftingCombination` instance.\
 Order of the items does not matter.
