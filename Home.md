@@ -12,6 +12,7 @@
 
 ### Basics
 [About game time](https://github.com/vagrod/zara-rust/wiki/Game-Time)\
+[About environment](https://github.com/vagrod/zara-rust/wiki/Environment)\
 [Controlling weather options](https://github.com/vagrod/zara-rust/wiki/Controlling-weather)\
 [Controlling player status](https://github.com/vagrod/zara-rust/wiki/Controlling-player-status)\
 [How to control regain rates](https://github.com/vagrod/zara-rust/wiki/Changing-regain-rates)\
