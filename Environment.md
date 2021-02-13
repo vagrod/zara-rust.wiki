@@ -7,4 +7,4 @@ Environment data consists of:
 - Rain intensity (0..1)
 
 Based on these parameters for example, [warmth](https://github.com/vagrod/zara-rust/wiki/Warmth-level) and [wetness](https://github.com/vagrod/zara-rust/wiki/Wetness-level) levels are calculated.\
-You can also use them in your monitors to make a desicions.
+You can also use them in your monitors to make decisions.
