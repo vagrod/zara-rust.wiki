@@ -15,8 +15,7 @@ This value is cached, so you can use it frequently. This value is a sum of all i
 ## Accessing inventory items
 To access collection of inventory items directly, use the `items` field. In order to do anything with it, you must borrow the collection:
 ``` rust
-let b = person.inventory.items.borrow();
-let meat = match b.get("Meat") {
+let meat = match person.inventory.items.borrow().get("Meat") {
     Some(item) => item,
     ...
 }
