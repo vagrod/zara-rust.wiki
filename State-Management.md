@@ -85,18 +85,14 @@ self.monitor_fatigue_state = match &self.monitor_fatigue {
 };
 
 // Restore monitor state
-match &self.monitor_fatigue {
-    Some(mid) => match &self.monitor_fatigue_state {
-        Some(st) => match monitors.get(mid) {
-            Some(m) => match m.as_any().downcast_ref::<FatigueSideEffects>() {
-                Some(o) => o.restore_state(st),
-                _ => { }
-            },
-            _ => { }
-        },
-        _ => { }
-    },
-    _ => { }
-};
+if let Some(st) = &self.monitor_fatigue_state {
+    if let Some(mid) = &self.monitor_fatigue {
+        if let Some(m) = monitors.get(mid) {
+            if let Some(o) = m.as_any().downcast_ref::<FatigueSideEffects>() {
+                o.restore_state(st)
+            }
+        }
+    }    
+}
 ```
 Where `mid` is an `id` of the registered monitor instance.
