@@ -74,7 +74,7 @@ let monitors = person.health.side_effects.borrow();
 
 // Get monitor state
 self.monitor_fatigue_state = match &self.monitor_fatigue {
-    Some(mid) => match &monitors.get(mid) {
+    Some(mid) => match monitors.get(mid) {
         Some(m) => match m.as_any().downcast_ref::<FatigueSideEffects>() {
             Some(o) => Some(o.get_state()),
             None => None
