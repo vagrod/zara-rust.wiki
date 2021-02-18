@@ -14,7 +14,7 @@ Basically, to save the whole state, you need to:
 - Get the core Zara state
 - Save your inventory items separately
 - Save active diseases and injuries separately (see below)
-- Save your disease monitors, inventory monitors and side effects monitors separately.
+- Save your disease monitors, inventory monitors and side effects monitors separately (see below)
 
 ## Saving and restoring core Zara state
 To get the core state, call
