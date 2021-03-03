@@ -10,3 +10,8 @@ injury.resume_blood_loss();
 ```
 
 These calls will fire the `BloodLossStopped` and `BloodLossResumed` [game events](https://github.com/vagrod/zara-rust/wiki/Game-events) respectively.
+
+You can check if particular injury has blood drain stopped by calling
+``` rust
+let value = injury.is_blood_stopped();
+```
