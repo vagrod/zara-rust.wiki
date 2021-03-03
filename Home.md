@@ -53,7 +53,8 @@
 ### Injuries and treatment
 [Declaring an injury](https://github.com/vagrod/zara-rust/wiki/Declaring-an-Injury)\
 [Injury treatment](https://github.com/vagrod/zara-rust/wiki/Injury-Treatment)\
-[Spawning an injury](https://github.com/vagrod/zara-rust/wiki/Spawning-an-Injury)
+[Spawning an injury](https://github.com/vagrod/zara-rust/wiki/Spawning-an-Injury)\
+[Controlling blood loss](https://github.com/vagrod/zara-rust/wiki/Controlling-blood-loss)
 
 ### Side effects monitors
 [Side effects monitors](https://github.com/vagrod/zara-rust/wiki/Side-effects-Monitors)\
