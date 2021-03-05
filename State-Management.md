@@ -24,7 +24,7 @@ let state = person.get_state();
 This will return `ZaraControllerStateContract`.\
 To restore this state, call
 ``` rust
-person.restore_state(state)
+person.restore_state(state);
 ```
 
 ## Saving and restoring diseases and injuries
