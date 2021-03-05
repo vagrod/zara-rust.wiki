@@ -1,7 +1,7 @@
 <table>
   <tr>
     <td width="230px"><img src="https://raw.githubusercontent.com/vagrod/zara-rust/master/logo_512.png" alt="Zara Logo" width = "230px" height = "210px" /></td>
-    <td>Welcome to zara::rust Wiki!<br />Here you will find all the information you need to include this framework into your project.<br /><br />This is a full-featured <a href="https://github.com/vagrod/zara/wiki">Zara Survival Engine</a> rewritten from scratch in Rust.<br /> Zara was inspired by Robinson's Requiem survival game from the mid 90's. The name of the engine is a reference to the planet Zarathustra where all the events in Robinson's Requiem are taking place.</td>
+    <td>Welcome to zara::rust Wiki!<br />Here you will find all the information you need to include this framework into your project.<br /><br />This is a full-featured <a href="https://github.com/vagrod/zara/">Zara Survival Engine</a> rewritten from scratch in Rust.<br /> Zara was inspired by Robinson's Requiem survival game from the mid 90's. The name of the engine is a reference to the planet Zarathustra where all the events in Robinson's Requiem are taking place.</td>
    </tr> 
   </tr>
 </table>
