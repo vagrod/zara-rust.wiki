@@ -31,7 +31,7 @@ person.restore_state(state);
 These objects must be stored separately. To save the state of active diseases, you should do something like
 ``` rust
 for (key, disease) in person.health.diseases.borrow().iter() {
-    self.diseases.insert(key.to_string(), disease.get_state());
+    self.diseases.insert(key.clone(), disease.get_state());
 }
 ```
 Where `self.diseases` is a collection that will hold these states (`ActiveDiseaseStateContract`).\
