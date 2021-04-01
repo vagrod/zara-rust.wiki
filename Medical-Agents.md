@@ -25,7 +25,7 @@ person.health.register_medical_agents (
         ]
     );
 ```
-`MedicalAgentBuilder` allows you to easily describe a medical agent. `and_lasts_for_minutes` tells medical agent, how long will one "dose" be present in a blood.
+`MedicalAgentBuilder` allows you to easily describe a medical agent. `and_lasts_for_minutes` tells medical agent, for how long will one "dose" be present in a blood.
 
 ## Accessing medical agents
 To access medical agents, refer to the `medical_agents` object:
